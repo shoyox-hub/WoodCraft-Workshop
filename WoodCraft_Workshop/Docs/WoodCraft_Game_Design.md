@@ -4,7 +4,7 @@
 **Project:** Educational Game for WoodCraft Furniture  
 **Developer:** Hashir Ahmed  
 **Task:** 2 – Design  
-**Version:** 1.2  
+**Version:** 1.3  
 **Engine:** Unreal Engine 5 (proposed)
 
 ---
@@ -30,7 +30,7 @@ The game builds on the six learning goals established in Task 1:
 
 **Proposed audience:** Beginners with little or no woodworking experience.
 
-Instructions will use plain language, visual demonstrations, and step-by-step activities. The final age group, reading level, and educational requirements require mentor or client confirmation.
+Instructions will use plain language, visual demonstrations, and step-by-step activities.
 
 ## 4. Realistic Furniture-Making Workflow
 
@@ -49,7 +49,7 @@ The design follows a simplified furniture-maker workflow. The player should unde
 11. **Inspect the finished item:** Check the chair against a simple quality checklist, such as correct components, visible fit, and completion of finishing.
 12. **Review the job result:** See the learning score, material usage, mistakes, and feedback.
 
-This is a teaching sequence. Actual workshop methods, tolerances, machinery, and safety procedures must be confirmed by a qualified WoodCraft representative before being presented as real operating instructions.
+This is a simplified teaching sequence. Tool interactions are simulated and are not instructions for operating real workshop machinery.
 
 ## 5. First Two Minutes of Gameplay
 
@@ -67,7 +67,7 @@ The player selects a chair component and enters its required measurement in mill
 
 ## 6. Illustrative Chair Order and Material Data
 
-**Important:** The following values are fictional prototype data to demonstrate the proposed data structure. They are not WoodCraft Furniture specifications, supplier quotations, or verified manufacturing dimensions. They must be replaced or approved by the client before production use.
+**Sample data note:** The following values are fictional sample data created for the prototype. They demonstrate the proposed data structure and gameplay and are not actual company specifications, supplier quotations, or verified manufacturing dimensions.
 
 ### Sample job order
 
@@ -99,7 +99,7 @@ These dimensions are simplified examples for the game. They do not constitute a 
 | ST-P01 | Pine | Board, 2400 mm long | 4 boards | PKR 500 per board |
 | ST-P02 | Pine | Panel, 1200 × 600 × 20 mm | 1 panel | PKR 1,300 per panel |
 
-The sample stock list is intentionally small for teaching. The prototype should compare required material with available stock and show a clear shortage message when the required material is unavailable. A proper cutting/yield calculation and allowance for defects or waste will be designed only after the client confirms real stock sizes and workshop practices.
+The sample stock list is intentionally small for teaching. The prototype compares the example material requirements with the example stock and shows a clear shortage message when required material is unavailable. Cutting yield, defects, and waste are simplified in this prototype.
 
 ### Example cost breakdown
 
@@ -111,7 +111,7 @@ The sample stock list is intentionally small for teaching. The prototype should 
 | Cross-support material | PKR 400 |
 | **Total** | **PKR 3,300** |
 
-The cost breakdown is a simplified learning example, not a verified calculation from the sample stock table. Before implementation, the cost model must be made consistent with the approved stock units, purchase quantities, offcuts, and waste rules.
+The cost breakdown is sample prototype data. It is a simplified learning example and is not calculated from the sample stock table.
 
 ## 7. Gameplay Activities and Task 1 Mapping
 
@@ -190,7 +190,7 @@ Example messages:
 - **Incorrect:** "Incorrect measurement. The required length is 450 mm. Please try again."
 - **Missing data:** "This component's specifications are incomplete. Please ask the supervisor to review the job."
 
-The allowed measurement range and any acceptable tolerance must be defined with the client. The game must not silently accept invalid, missing, or out-of-range data.
+For the prototype, a measurement is accepted only when it matches the required value. The game must not silently accept invalid, missing, or out-of-range data.
 
 ## 10. Scoring and Progression
 
@@ -204,7 +204,7 @@ Players receive feedback based on:
 - Completion of finishing activities.
 - Recognition of workshop safety practices.
 
-Players can retry learning activities. The scoring system should reward understanding and accuracy rather than speed alone. Any measurement tolerance or scoring weights require mentor/client approval.
+Players can retry learning activities. The scoring system rewards understanding and accuracy rather than speed alone.
 
 ## 11. Visual and Audio Direction
 
@@ -246,7 +246,7 @@ These are requirements to verify during implementation; they are not claims that
 - Use appropriately sized textures and meshes, level-of-detail settings, and collision complexity for the target hardware.
 - Avoid unnecessary per-frame processing for static order, stock, and instruction data.
 - Load only the assets needed for the current workshop activity where practical.
-- Agree on target hardware and a frame-rate/memory budget with the mentor before implementation, then record profiling results on that hardware.
+- Define a target hardware profile and frame-rate/memory budget for the prototype, then record profiling results on that hardware.
 
 ### Security and Data Integrity
 - Validate all player-entered measurements and selections before using them.
@@ -255,19 +255,6 @@ These are requirements to verify during implementation; they are not claims that
 - Do not include passwords, API keys, personal customer information, or other secrets in the repository or game build.
 - If saving progress is added, store only the minimum learning data required and validate loaded data before using it.
 - Do not connect to a real inventory, customer database, or payment system in the initial prototype.
-
-## 14. Assumptions Requiring Confirmation
-
-The original project brief does not specify:
-- Target age group and educational level.
-- Approved woodworking curriculum and safety instructions.
-- Official WoodCraft product designs and component dimensions.
-- Real wood types, stock sizes, quantities, prices, and waste allowances.
-- Required platform and minimum hardware.
-- Client branding, visual references, or accessibility requirements.
-- Measurement tolerances and assessment criteria.
-
-The proposed beginner audience, Unreal Engine 5, 3D workshop, chair project, sample data, and performance targets are design assumptions. The mentor/client should confirm them before implementation. Real workshop safety procedures must be reviewed by a qualified person.
 
 ---
 
