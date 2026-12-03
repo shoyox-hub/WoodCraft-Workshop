@@ -85,6 +85,32 @@ Task 2 – Design.
 
 The next stage will use these learning goals to establish the game design, gameplay flow, user interface and visual direction.
 
+## Task 2 – Game Design
+
+### Files
+- `docs/WoodCraft_Game_Design.md` – Contains the proposed game concept, learning activities, gameplay flow, sample furniture data, UI design, and measurement validation rules.
+- `tests/Task2_Design_Test_Plan.md` – Contains design review checks and planned tests for normal and invalid inputs.
+
+### How to Run
+Task 2 currently contains design documentation and is not a playable game.
+
+1. Open this GitHub repository.
+2. Open the `docs` folder.
+3. Select `WoodCraft_Game_Design.md`.
+4. Read the proposed game design.
+
+### How to Check
+1. Review the six learning objectives from Task 1.
+2. Check that the gameplay activities support those objectives.
+3. Review the sample furniture data and measurements.
+4. Check the input validation rules.
+5. Open the `tests` folder.
+6. Review `Task2_Design_Test_Plan.md` and its expected results.
+
+### Current Status
+Task 2 design documentation and test planning are being prepared. Gameplay mechanics have not yet been implemented.
+
+
 ## Developer
 
 Hashir Ahmed
