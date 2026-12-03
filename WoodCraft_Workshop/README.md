@@ -4,7 +4,7 @@ An educational game project for WoodCraft Furniture.
 
 **Developer:** Hashir Ahmed  
 **Project:** Educational Game Development  
-**Current Stage:** Task 2 – Design (design documents prepared; mentor review and approval pending)
+**Current Stage:** Task 2 – Design (design documentation and test plans published)
 
 ## Project Overview
 
@@ -39,7 +39,7 @@ See [WoodCraft_Learning_Goals.md](Docs/WoodCraft_Learning_Goals.md).
 
 ## How to Run
 
-There is currently no playable game, executable, or live gameplay demo. This repository publishes the project documentation for review. Unreal Engine 5 is a proposed engine for later implementation.
+The Task 2 published result is this public GitHub repository. It contains the Game Design Document, Task 1 learning goals, and Task 1/Task 2 test plans. These documents are the published deliverable for the current design stage. A playable game build will be produced during implementation in a later task. Unreal Engine 5 is the proposed engine.
 
 ## Task 2 Completion Checklist
 
