@@ -25,7 +25,6 @@ The initial learning experience focuses on manufacturing a simple wooden chair.
 
 The game will use simple instructions, interactive demonstrations and practical activities to explain woodworking concepts.
 
-The final target age group requires mentor or client confirmation.
 
 ## 3. Learning Goals
 
