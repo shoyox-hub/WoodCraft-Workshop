@@ -52,7 +52,6 @@ The Task 2 published result is this public GitHub repository. It contains the Ga
 | Performance checks | Planned; not executed | Requires an Unreal build, agreed target hardware, and profiling |
 | Security/data-integrity checks | Planned; not executed | Requires implementation and repository/build review |
 | Published result | Documentation published | GitHub repository is public; no playable build or demo yet |
-| Mentor/client review | Pending | Confirm assumptions, dimensions, stock, costs, tolerances, platform, and curriculum |
 
 ## Project Structure
 
@@ -79,6 +78,6 @@ The original project brief does not specify the target age group, exact curricul
 
 ## Next Stage
 
-Submit Task 2 for mentor review. After approval and confirmation of the outstanding assumptions, plan and implement the core gameplay mechanics for Task 3.
+Use the completed design as the basis for Task 3. Confirm outstanding assumptions about dimensions, stock, costs, tolerances, platform, and curriculum before those details are used in implementation.
 
 **Developer:** Hashir Ahmed
