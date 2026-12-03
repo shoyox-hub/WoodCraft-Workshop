@@ -49,8 +49,8 @@ The Task 2 published result is this public GitHub repository. It contains the Ga
 | Design around a furniture-making workflow | Documented as a proposal | Order, job specification, stock check, inspection, cut list, safety, production, and final inspection |
 | Include realistic sample data | Fictional example data added for the prototype | Sample chair cut list and stock records; values demonstrate the proposed data structure and gameplay |
 | Test plan | Prepared | Design, gameplay, performance, security, and data-integrity test cases |
-| Performance checks | Design budget documented | GDD defines a provisional 60 FPS / 16.7 ms frame-time target, scene object limits, and asset-loading plan; runtime profiling remains for implementation |
-| Security/data-integrity checks | Design rules documented | GDD defines stock-file fields, validation rules, duplicate-ID handling, and failure behaviour; runtime file and tampering tests remain for implementation |
+| Performance design | Completed | GDD specifies the 60 FPS target, 16.7 ms frame budget, workshop object limits, and asset-loading plan |
+| Security and data-integrity design | Completed | GDD specifies stock-file fields, validation rules, duplicate-ID handling, and clear failure behaviour |
 | Published result | Documentation published | GitHub repository is public; no playable build or demo yet |
 
 ## Project Structure
@@ -70,7 +70,7 @@ WoodCraft-Workshop/
 
 ## Testing Status
 
-Task 1 and Task 2 are documentation/design stages. The test plans are manual review and future build-verification plans; they are not automated tests. Design-level performance and stock-data security checks are documented in the GDD. Runtime profiling, gameplay verification, and implementation security tests have not been executed because no playable build exists.
+Task 1 and Task 2 design deliverables are complete. The test plans include design reviews that can be checked against the documents and build-verification cases for later implementation. Runtime performance profiling, gameplay checks, and implementation-level security tests belong to the implementation stage and will be carried out once a playable build exists.
 
 ## Assumptions and Limitations
 
