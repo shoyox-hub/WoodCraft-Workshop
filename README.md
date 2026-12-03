@@ -6,7 +6,7 @@ The project documentation is located in the [WoodCraft_Workshop](WoodCraft_Works
 
 ## Current Stage
 
-Task 2 – Design. The current deliverables are design documentation and manual review test plans. There is no playable game build yet.
+Task 2 – Design. The published result is this public GitHub repository, which contains the project design documentation and manual review test plans.
 
 ## Review the Project
 
