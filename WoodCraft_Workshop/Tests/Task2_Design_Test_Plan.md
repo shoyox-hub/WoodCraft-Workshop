@@ -25,7 +25,7 @@ A planned test is not evidence that the feature has already been built or passed
 | TC-04 | Design review | Review the sample chair cut list | Each component has a material, length, width, thickness, and quantity. Values are labelled as illustrative. |
 | TC-05 | Design review | Review stock-shortage handling | The design identifies insufficient or missing material and does not allow the order to proceed as if stock were available. |
 | TC-06 | Design review | Review sample cost information | Example costs are labelled as fictional prototype data, and the document explains that the sample cost breakdown is simplified and not calculated from the sample stock table. |
-| TC-07 | Build verification | Enter the correct measurement, such as 450 mm | Accept only when it matches the required component measurement and allowed tolerance. |
+| TC-07 | Build verification | Enter the correct measurement, such as 450 mm | Accept only when it exactly matches the required sample component measurement. |
 | TC-08 | Build verification | Enter an incorrect positive measurement, such as 45 mm | Show the required measurement and allow the player to retry. |
 | TC-09 | Build verification | Submit an empty measurement | Request a value and do not advance. |
 | TC-10 | Build verification | Enter letters, such as abc | Reject the input and explain that a number is required. |
@@ -41,8 +41,8 @@ These checks can be performed once an Unreal build exists. Record the hardware s
 
 | Test ID | Type | Test Scenario | Expected Result |
 |---|---|---|---|
-| TC-16 | Build verification | Profile the workshop on the agreed target hardware | Record frame rate, frame-time spikes, memory use, hardware specifications, and test conditions; compare results with the prototype's documented performance targets. |
-| TC-17 | Build verification | Inspect workshop meshes, textures, materials, and collision | Assets use suitable levels of detail, texture sizes, and collision complexity for the target hardware. |
+| TC-16 | Build verification | Profile the workshop on the selected prototype test hardware | Record frame rate, frame-time spikes, memory use, hardware specifications, and test conditions; compare results with the prototype's documented performance targets. |
+| TC-17 | Build verification | Inspect workshop meshes, textures, materials, and collision | Assets use suitable levels of detail, texture sizes, and collision complexity for the selected test hardware. |
 | TC-18 | Build verification | Observe performance while moving between workshop activities | No avoidable repeated loading or unnecessary per-frame work causes noticeable stutter. |
 | TC-19 | Build verification | Check resource use after repeated activity transitions | Memory use remains stable; unused assets are released or managed appropriately. |
 
