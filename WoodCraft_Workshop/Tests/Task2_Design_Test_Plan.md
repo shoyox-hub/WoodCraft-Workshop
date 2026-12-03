@@ -3,53 +3,99 @@
 **Project:** WoodCraft Workshop  
 **Task:** Task 2 – Design  
 **Developer:** Hashir Ahmed  
-**Version:** 1.1
+**Version:** 1.2
 
 ## 1. Purpose
 
-This test plan checks whether the proposed game design is understandable, consistent with the six learning goals, and prepared for common input and data errors.
+This plan checks whether the proposed design is understandable, follows a plausible furniture-making workflow, supports the six Task 1 learning goals, and accounts for input errors, performance, and basic security/data-integrity risks.
 
-These are design-review checks and planned gameplay tests. They do not mean that gameplay or input validation has already been implemented.
+The checks below are a mixture of:
+- **Design review:** Can be checked against the documents now.
+- **Build verification:** Must be performed after the relevant gameplay or systems are implemented.
 
-## 2. Test Cases
+A planned test is not evidence that the feature has already been built or passed.
 
-| Test ID | Test Scenario | Expected Result |
+## 2. Design and Workflow Test Cases
+
+| Test ID | Type | Test Scenario | Expected Result |
+|---|---|---|---|
+| TC-01 | Design review | Review the first two minutes of gameplay | The player understands the order, job specification, stock review, and first measurement activity. |
+| TC-02 | Design review | Compare gameplay activities with the six Task 1 learning goals | Every learning goal maps to at least one activity. |
+| TC-03 | Design review | Review the proposed furniture-maker workflow | The order, specification, stock check, material inspection, cut list, safety check, production activities, and final inspection appear in a logical sequence. |
+| TC-04 | Design review | Review the sample chair cut list | Each component has a material, length, width, thickness, and quantity. Values are labelled as illustrative. |
+| TC-05 | Design review | Review stock-shortage handling | The design identifies insufficient or missing material and does not allow the order to proceed as if stock were available. |
+| TC-06 | Design review | Review sample cost information | Example costs are labelled illustrative and the document explains that the cost model needs reconciliation with approved stock units and waste rules. |
+| TC-07 | Build verification | Enter the correct measurement, such as 450 mm | Accept only when it matches the required component measurement and allowed tolerance. |
+| TC-08 | Build verification | Enter an incorrect positive measurement, such as 45 mm | Show the required measurement and allow the player to retry. |
+| TC-09 | Build verification | Submit an empty measurement | Request a value and do not advance. |
+| TC-10 | Build verification | Enter letters, such as abc | Reject the input and explain that a number is required. |
+| TC-11 | Build verification | Enter a negative measurement, such as -450 | Reject the value and explain that negative measurements are not allowed. |
+| TC-12 | Build verification | Enter a value outside the permitted range | Reject it safely and explain that the value is outside the allowed range. |
+| TC-13 | Build verification | Load a component with a missing dimension or quantity | Identify the incomplete record and prevent the related activity from proceeding. |
+| TC-14 | Design review | Review workshop safety content | The design includes a safety briefing/check before simulated tool-use activities. |
+| TC-15 | Design review | Review the final quality check | The player can review whether required components and finishing activities were completed. |
+
+## 3. Performance Checks
+
+These checks cannot be completed until an Unreal build exists and target hardware is agreed.
+
+| Test ID | Type | Test Scenario | Expected Result |
+|---|---|---|---|
+| TC-16 | Build verification | Profile the workshop on the agreed target hardware | Record frame rate, frame-time spikes, memory use, and test conditions; compare results with a target budget agreed with the mentor. |
+| TC-17 | Build verification | Inspect workshop meshes, textures, materials, and collision | Assets use suitable levels of detail, texture sizes, and collision complexity for the target hardware. |
+| TC-18 | Build verification | Observe performance while moving between workshop activities | No avoidable repeated loading or unnecessary per-frame work causes noticeable stutter. |
+| TC-19 | Build verification | Check resource use after repeated activity transitions | Memory use remains stable; unused assets are released or managed appropriately. |
+
+## 4. Security and Data-Integrity Checks
+
+These checks are design requirements now and must be verified against the implementation later.
+
+| Test ID | Type | Test Scenario | Expected Result |
+|---|---|---|---|
+| TC-20 | Build verification | Enter invalid, negative, extremely large, or non-numeric measurement values | Inputs are validated before use; invalid values do not crash the game or bypass the activity. |
+| TC-21 | Build verification | Load a furniture or stock record with missing or invalid required fields | The record is rejected or flagged with a clear message; the game does not treat it as valid. |
+| TC-22 | Repository review | Search project files and configuration for passwords, API keys, or private customer information | No secrets or unnecessary personal information are committed to the repository. |
+| TC-23 | Build verification | Attempt to change read-only sample order or stock data through normal player interaction | The player cannot unintentionally alter protected reference data. |
+| TC-24 | Build verification | If progress saving is implemented, load malformed or altered save data | The data is validated and handled safely without a crash or corrupted progression. |
+
+## 5. Failure Handling Rules
+
+The game must:
+- Reject empty, non-numeric, negative, and out-of-range measurements.
+- Show a clear message and allow correction where appropriate.
+- Never crash or silently accept invalid measurement values.
+- Identify missing furniture or stock information before the related activity starts.
+- Show a stock-shortage message rather than pretending required materials are available.
+- Avoid exposing secrets or private customer data.
+
+The measurement tolerance and allowed range must be agreed with the client before implementation.
+
+## 6. Test Execution Status
+
+No playable game build exists at this stage. Therefore, the build-verification tests have not been executed.
+
+| Test IDs | Current Status | When to Execute |
 |---|---|---|
-| TC-01 | Review the first two minutes of gameplay | The player can understand the initial objective and first activity. |
-| TC-02 | Check the six learning objectives | Each learning objective is represented by at least one proposed game activity. |
-| TC-03 | Enter the correct measurement, 450 | The measurement is accepted when 450 mm is required. |
-| TC-04 | Enter an incorrect measurement, 45 | A clear correction message is displayed and the player can retry. |
-| TC-05 | Submit an empty measurement | The game requests a measurement and does not proceed. |
-| TC-06 | Enter letters, such as abc | The game rejects the input and explains that a number is required. |
-| TC-07 | Enter a negative measurement, such as -450 | The game rejects the value and explains that negative measurements are not allowed. |
-| TC-08 | Review furniture data with a missing dimension or quantity | Missing information is identified and is not treated as valid data. |
-| TC-09 | Review sample furniture prices and quantities | Values are clearly labelled as illustrative and the quantity-based cost calculation is consistent. |
-| TC-10 | Review the proposed gameplay flow | Activities follow a logical order from receiving an order through the furniture-learning activities. |
-| TC-11 | Review the workshop safety learning goal | The design includes a safety briefing or safety-check activity before relevant tool-use activities. |
+| TC-01 to TC-06 | Pending design review | During mentor review of Task 2 |
+| TC-07 to TC-15 | Not yet executed | After the relevant gameplay is implemented |
+| TC-16 to TC-19 | Not yet executed | After a build exists and target hardware/budgets are agreed |
+| TC-20 to TC-21 | Not yet executed | After input and data systems are implemented |
+| TC-22 | Can be reviewed now and at each major update | During repository review |
+| TC-23 to TC-24 | Not yet executed | If protected data and save systems are implemented |
 
-## 3. Failure Handling
+## 7. Completion Evidence
 
-Invalid measurements must never be accepted.
+For each executed build test, record:
+- Test ID and date.
+- Build/version tested.
+- Hardware and settings where performance is involved.
+- Steps performed.
+- Expected and actual result.
+- Pass/fail status.
+- Screenshot, log, or short note as evidence.
+- Any issue found and its resolution.
 
-The proposed game should display a clear message for:
-- Empty input: request a measurement.
-- Non-numeric input: explain that a number in millimetres is required.
-- Negative input: explain that negative measurements are not allowed.
-- Incorrect positive input: show the required measurement and allow another attempt.
-
-The player must be able to correct the input without the game crashing or bypassing the activity.
-
-Missing furniture information should also be identified before the player proceeds with the related activity.
-
-## 4. Test Execution Status
-
-All test cases are currently design-review checks or planned gameplay tests. They have not been executed against a playable build.
-
-Actual gameplay testing will take place after the relevant mechanics have been implemented.
-
-| Test ID | Status | Notes |
-|---|---|---|
-| TC-01 to TC-11 | Not yet executed | Planned for design review and later gameplay implementation. |
+Do not mark a build-verification test as passed until it has actually been run against a build.
 
 ---
 
