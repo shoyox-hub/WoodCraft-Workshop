@@ -4,16 +4,16 @@
 **Project:** Educational Game for WoodCraft Furniture  
 **Developer:** Hashir Ahmed  
 **Task:** 2 – Design  
-**Version:** 1.0  
+**Version:** 1.1  
 **Engine:** Unreal Engine 5 (proposed)
 
 ---
 
 ## 1. Game Overview
 
-WoodCraft Workshop is an educational 3D game designed to teach beginners the fundamentals of woodworking and furniture manufacturing.
+WoodCraft Workshop is a proposed educational 3D game designed to teach beginners the fundamentals of woodworking and furniture manufacturing.
 
-Players enter a virtual woodworking workshop and complete practical activities involving material selection, measuring, cutting, assembling and finishing wooden furniture.
+Players enter a virtual woodworking workshop and complete learning activities involving material selection, measuring, cutting, assembling, finishing wooden furniture, and recognizing workshop hazards.
 
 The first learning project focuses on manufacturing a simple wooden chair.
 
@@ -34,7 +34,7 @@ These objectives are based on the six learning goals established in Task 1.
 
 **Proposed audience:** Beginners with little or no woodworking experience.
 
-The game will use simple instructions, visual demonstrations and interactive activities to make woodworking easier to understand.
+The game will use simple instructions, visual demonstrations, and interactive activities to make woodworking easier to understand.
 
 The final age group and educational requirements require confirmation from the mentor or client.
 
@@ -65,7 +65,7 @@ The player inspects available wood materials and selects the required material.
 
 **01:30–02:00 – Measuring Activity**
 
-The player approaches the workbench, selects a wooden component and enters its measurement.
+The player approaches the workbench, selects a wooden component, and enters its measurement.
 
 The game checks the measurement and provides feedback.
 
@@ -91,7 +91,7 @@ The following data is illustrative and intended for the prototype. It is not off
 
 **Total illustrative material cost: PKR 3,300**
 
-The data will be used to populate furniture orders, material selection screens and measurement activities.
+The data will be used to populate furniture orders, material-selection screens, and measurement activities. It must be confirmed or replaced with client-approved data before production use.
 
 ## 6. Gameplay Flow
 
@@ -100,11 +100,12 @@ The main gameplay loop follows these stages:
 1. Receive a furniture order.
 2. Review the required specifications.
 3. Identify and select the correct wood.
-4. Measure the required components.
-5. Perform cutting activities.
-6. Assemble the furniture.
-7. Complete sanding and finishing.
-8. Receive a final score and feedback.
+4. Review relevant workshop safety instructions.
+5. Measure the required components.
+6. Perform a guided cutting activity.
+7. Assemble the furniture.
+8. Complete sanding and finishing.
+9. Receive a final score and learning feedback.
 
 Each activity corresponds to one or more learning goals from Task 1.
 
@@ -125,6 +126,7 @@ The game will use a simple and readable interface.
 - Available tools.
 - Task instructions.
 - Progress indicator.
+- Access to relevant safety reminders.
 
 ### Measurement Interface
 - Component name.
@@ -171,7 +173,7 @@ Measurement input must be validated before the player can continue.
 
 "Incorrect measurement. The required length is 450 mm. Please try again."
 
-Invalid inputs must not crash the game or allow the player to bypass the activity.
+Invalid inputs must not crash the game or allow the player to bypass the activity. The player should be able to correct the input and retry.
 
 ## 9. Scoring and Progression
 
@@ -186,9 +188,7 @@ Scoring will consider:
 - Completion of finishing activities.
 - Understanding of workshop safety.
 
-Players can retry activities to improve their performance.
-
-The scoring system will reward accuracy and understanding rather than speed alone.
+Players can retry activities to improve their performance. The scoring system will reward accuracy and understanding rather than speed alone.
 
 ## 10. Visual and Audio Direction
 
@@ -203,6 +203,7 @@ The environment will include:
 - Hand tools.
 - Furniture components.
 - Workshop storage and shelves.
+- Clearly marked safety equipment and safety information.
 
 The interface should remain simple and readable without distracting from the educational activities.
 
@@ -222,12 +223,13 @@ The first playable version will focus on:
 - One woodworking workshop.
 - One wooden chair project.
 - Material selection.
-- Measurement activities.
-- Basic cutting and assembly interactions.
-- Sanding and finishing activities.
+- A workshop safety briefing and basic safety-check activity.
+- Measurement activities with input validation.
+- Basic guided cutting and assembly interactions.
+- Sanding and finishing learning activities.
 - Basic scoring and progress tracking.
 
-Advanced machinery simulation, multiplayer and additional furniture projects are outside the initial scope.
+Advanced machinery simulation, multiplayer, and additional furniture projects are outside the initial scope.
 
 ## 12. Assumptions Requiring Confirmation
 
@@ -240,7 +242,7 @@ The original project brief does not specify:
 - Required game platform.
 - Client branding and visual references.
 
-The sample furniture data and proposed gameplay should be reviewed with the mentor before implementation.
+The sample furniture data and proposed gameplay should be reviewed with the mentor before implementation. Unreal Engine 5 and the 3D workshop presentation are also proposed design choices, not confirmed requirements.
 
 ---
 
