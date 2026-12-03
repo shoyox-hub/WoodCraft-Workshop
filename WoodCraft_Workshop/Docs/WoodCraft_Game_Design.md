@@ -188,9 +188,9 @@ Example messages:
 - **Negative:** "Measurement cannot be negative. Please enter a valid positive value."
 - **Empty:** "Measurement required. Please enter a value."
 - **Incorrect:** "Incorrect measurement. The required length is 450 mm. Please try again."
-- **Missing data:** "This component's specifications are incomplete. Please ask the supervisor to review the job."
+- **Missing data:** "This component's specifications are incomplete. The order cannot continue until the missing information is corrected."
 
-For the prototype, a measurement is accepted only when it matches the required value. The game must not silently accept invalid, missing, or out-of-range data.
+For the prototype, a measurement is accepted only when it matches the required value. If a component has missing or invalid required data, stop the order, show a clear message identifying the incomplete information, and do not silently skip the component or crash. The game must not silently accept invalid, missing, or out-of-range data.
 
 ## 10. Scoring and Progression
 
