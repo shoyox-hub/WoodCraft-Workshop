@@ -39,7 +39,7 @@ See [WoodCraft_Learning_Goals.md](Docs/WoodCraft_Learning_Goals.md).
 
 ## How to Run
 
-The Task 2 published result is this public GitHub repository. It contains the Game Design Document, Task 1 learning goals, and Task 1/Task 2 test plans. These documents are the published deliverable for the current design stage. A playable game build will be produced during implementation in a later task. Unreal Engine 5 is the proposed engine.
+The Task 2 deliverable is a set of design documents in this repository. Read the [Task 1 Learning Goals](Docs/WoodCraft_Learning_Goals.md), then the [Task 2 Game Design Document](Docs/WoodCraft_Game_Design.md), and use the [Task 2 Design Test Plan](Tests/Task2_Design_Test_Plan.md) to review the design checks. The [Task 1 Test Plan](Tests/Task1_Test_Plan.md) records the checks for the learning-goals deliverable.
 
 ## Task 2 Completion Checklist
 
@@ -78,6 +78,6 @@ The original project brief does not specify the target age group, exact curricul
 
 ## Next Stage
 
-Use the completed design as the basis for Task 3. Keep the prototype's sample dimensions, stock, costs, and tolerances clearly labelled as illustrative, and define the chosen platform and curriculum scope as implementation proceeds.
+Use the completed design as the basis for Task 3. Keep the prototype's sample dimensions, stock, costs, and tolerances clearly labelled as illustrative, and define the chosen platform and curriculum scope as implementation proceeds. A playable game build will be produced during implementation in a later task.
 
 **Developer:** Hashir Ahmed
