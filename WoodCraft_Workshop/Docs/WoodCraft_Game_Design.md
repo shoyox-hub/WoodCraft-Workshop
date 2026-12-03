@@ -4,245 +4,270 @@
 **Project:** Educational Game for WoodCraft Furniture  
 **Developer:** Hashir Ahmed  
 **Task:** 2 – Design  
-**Version:** 1.1  
+**Version:** 1.2  
 **Engine:** Unreal Engine 5 (proposed)
 
 ---
 
 ## 1. Game Overview
 
-WoodCraft Workshop is a proposed educational 3D game designed to teach beginners the fundamentals of woodworking and furniture manufacturing.
+WoodCraft Workshop is a proposed educational 3D game designed to introduce beginners to the basic stages of furniture production. Players work through a simulated workshop order, from understanding the customer's requirements and checking materials to measuring, cutting, assembling, finishing, and inspecting a wooden chair.
 
-Players enter a virtual woodworking workshop and complete learning activities involving material selection, measuring, cutting, assembling, finishing wooden furniture, and recognizing workshop hazards.
+The game is an educational simulation, not a replacement for supervised real-world workshop training. All tool interactions will be guided and simplified.
 
-The first learning project focuses on manufacturing a simple wooden chair.
+## 2. Learning Objectives
 
-## 2. Game Objectives
+The game builds on the six learning goals established in Task 1:
 
-The game aims to help players:
-
-- Identify common types of wood.
-- Understand furniture measurements.
-- Learn basic wood-cutting procedures.
-- Understand furniture assembly.
-- Learn surface sanding and finishing.
-- Recognize basic workshop safety practices.
-
-These objectives are based on the six learning goals established in Task 1.
+- Identify common wood types and their uses.
+- Understand material measurements and units.
+- Understand how components are prepared to specified dimensions.
+- Identify and assemble furniture components in the correct order.
+- Understand sanding and basic surface finishing.
+- Recognize workshop hazards and safe working practices.
 
 ## 3. Target Audience
 
 **Proposed audience:** Beginners with little or no woodworking experience.
 
-The game will use simple instructions, visual demonstrations, and interactive activities to make woodworking easier to understand.
+Instructions will use plain language, visual demonstrations, and step-by-step activities. The final age group, reading level, and educational requirements require mentor or client confirmation.
 
-The final age group and educational requirements require confirmation from the mentor or client.
+## 4. Realistic Furniture-Making Workflow
 
-## 4. Game Concept and First Two Minutes
+The design follows a simplified furniture-maker workflow. The player should understand why each stage happens and what information is needed before moving to the next stage.
 
-The player starts inside a virtual woodworking workshop.
+1. **Receive the customer order:** Review the product, requested quantity, required material, dimensions, and estimated completion requirements.
+2. **Review the job specification:** Check the component list and understand the measurements and quantities needed for one chair.
+3. **Check material stock:** Compare the required wood type and approximate stock available in the workshop. Identify insufficient or missing stock before starting.
+4. **Inspect and select materials:** Choose suitable boards and identify visible defects in the simulated activity. The game explains that damaged or unsuitable stock should be set aside for review.
+5. **Prepare a cut list:** Review each component's length, width, thickness, and quantity. The cut list becomes the reference for the measuring activity.
+6. **Complete the safety check:** Review the relevant safety reminder and select the required protective equipment before simulated tool activities.
+7. **Measure and mark components:** Enter or select measurements in millimetres and compare them with the cut list.
+8. **Complete guided cutting:** Follow a simplified, non-operational cutting interaction. The game checks that the selected component and target dimensions match the job specification.
+9. **Assemble the chair:** Identify the components and place them in the correct assembly sequence.
+10. **Sand and finish:** Choose the appropriate learning activity and identify when the surface is ready for the next stage.
+11. **Inspect the finished item:** Check the chair against a simple quality checklist, such as correct components, visible fit, and completion of finishing.
+12. **Review the job result:** See the learning score, material usage, mistakes, and feedback.
 
-### Gameplay sequence
+This is a teaching sequence. Actual workshop methods, tolerances, machinery, and safety procedures must be confirmed by a qualified WoodCraft representative before being presented as real operating instructions.
 
-**00:00–00:30 – Workshop Introduction**
+## 5. First Two Minutes of Gameplay
 
-The player enters the workshop and receives a short introduction explaining the environment and available activities.
+**00:00–00:30 – Workshop introduction**  
+The player enters the workshop and receives a short explanation of the work area and the learning objective.
 
-**00:30–01:00 – Furniture Order**
+**00:30–01:00 – Customer order**  
+A sample order requests one wooden chair. The player sees the product, material preference, component list, dimensions, quantities, and illustrative estimated material cost.
 
-A furniture order appears on screen requesting a wooden chair.
+**01:00–01:30 – Job and stock review**  
+The player reviews the cut list and checks the sample wood stock available in the workshop. If stock is insufficient, the game explains which material is missing instead of allowing the job to continue as if everything were available.
 
-The order displays:
-- Furniture name.
-- Required wood type.
-- Component dimensions.
-- Required quantities.
-- Estimated material cost.
+**01:30–02:00 – First measurement**  
+The player selects a chair component and enters its required measurement in millimetres. The game validates the value and provides a clear response.
 
-**01:00–01:30 – Material Selection**
+## 6. Illustrative Chair Order and Material Data
 
-The player inspects available wood materials and selects the required material.
+**Important:** The following values are fictional prototype data to demonstrate the proposed data structure. They are not WoodCraft Furniture specifications, supplier quotations, or verified manufacturing dimensions. They must be replaced or approved by the client before production use.
 
-**01:30–02:00 – Measuring Activity**
+### Sample job order
 
-The player approaches the workbench, selects a wooden component, and enters its measurement.
+| Field | Example Value |
+|---|---|
+| Order ID | WC-001 |
+| Product | Wooden chair |
+| Order quantity | 1 chair |
+| Preferred material | Pine |
+| Measurement unit | Millimetres (mm) |
+| Order status | New |
+| Estimated material cost | PKR 3,300 (illustrative) |
 
-The game checks the measurement and provides feedback.
+### Example component cut list
 
-## 5. Sample Furniture Data
+| Component | Wood Type | Length | Width | Thickness | Quantity per Chair |
+|---|---|---:|---:|---:|---:|
+| Chair legs | Pine | 450 mm | 45 mm | 45 mm | 4 |
+| Seat panel | Pine | 420 mm | 420 mm | 20 mm | 1 |
+| Back supports | Pine | 400 mm | 40 mm | 20 mm | 2 |
+| Cross supports | Pine | 350 mm | 40 mm | 20 mm | 2 |
 
-The following data is illustrative and intended for the prototype. It is not official WoodCraft Furniture manufacturing or pricing data.
+These dimensions are simplified examples for the game. They do not constitute a structurally validated chair design.
 
-### Wooden Chair Order
+### Example stock record
 
-| Component | Wood Type | Dimensions | Quantity | Unit Price |
+| Stock ID | Wood Type | Stock Description | Available Quantity | Example Unit Cost |
 |---|---|---|---:|---:|
-| Chair legs | Pine | 450 mm | 4 | PKR 300 |
-| Chair seat | Pine | 420 × 420 mm | 1 | PKR 1,200 |
-| Back supports | Pine | 400 mm | 2 | PKR 250 |
-| Cross supports | Pine | 350 mm | 2 | PKR 200 |
+| ST-P01 | Pine | Board, 2400 mm long | 4 boards | PKR 500 per board |
+| ST-P02 | Pine | Panel, 1200 × 600 × 20 mm | 1 panel | PKR 1,300 per panel |
 
-### Estimated Material Cost
+The sample stock list is intentionally small for teaching. The prototype should compare required material with available stock and show a clear shortage message when the required material is unavailable. A proper cutting/yield calculation and allowance for defects or waste will be designed only after the client confirms real stock sizes and workshop practices.
 
-- Chair legs: PKR 1,200
-- Chair seat: PKR 1,200
-- Back supports: PKR 500
-- Cross supports: PKR 400
+### Example cost breakdown
 
-**Total illustrative material cost: PKR 3,300**
+| Material Group | Illustrative Cost |
+|---|---:|
+| Chair-leg material | PKR 1,200 |
+| Seat panel | PKR 1,200 |
+| Back-support material | PKR 500 |
+| Cross-support material | PKR 400 |
+| **Total** | **PKR 3,300** |
 
-The data will be used to populate furniture orders, material-selection screens, and measurement activities. It must be confirmed or replaced with client-approved data before production use.
+The cost breakdown is a simplified learning example, not a verified calculation from the sample stock table. Before implementation, the cost model must be made consistent with the approved stock units, purchase quantities, offcuts, and waste rules.
 
-## 6. Gameplay Flow
+## 7. Gameplay Activities and Task 1 Mapping
 
-The main gameplay loop follows these stages:
+| Gameplay Activity | Related Learning Goal |
+|---|---|
+| Identify and select wood samples | LG-01 Wood Identification |
+| Read the job specification and measure components | LG-02 Material Measurement |
+| Follow a guided cut list activity | LG-03 Cutting Techniques |
+| Place chair components in assembly order | LG-04 Furniture Assembly |
+| Complete sanding and finishing learning activity | LG-05 Surface Finishing |
+| Complete a safety briefing and hazard check | LG-06 Workshop Safety |
 
-1. Receive a furniture order.
-2. Review the required specifications.
-3. Identify and select the correct wood.
-4. Review relevant workshop safety instructions.
-5. Measure the required components.
-6. Perform a guided cutting activity.
-7. Assemble the furniture.
-8. Complete sanding and finishing.
-9. Receive a final score and learning feedback.
-
-Each activity corresponds to one or more learning goals from Task 1.
-
-## 7. User Interface Design
-
-The game will use a simple and readable interface.
+## 8. User Interface Design
 
 ### Main Menu
-- Start Game
+- Start Workshop
 - Learning Activities
 - Instructions
 - Settings
 - Exit
 
-### Workshop Interface
-- Current furniture order.
-- Required materials.
-- Available tools.
-- Task instructions.
+### Order Screen
+- Order ID and product name.
+- Requested quantity.
+- Material preference.
+- Component cut list.
+- Illustrative estimated cost.
+- Job status.
+
+### Stock Screen
+- Material type and stock ID.
+- Stock dimensions and available quantity.
+- Selectable material samples.
+- Clear shortage or unavailable-stock message.
+
+### Workshop Screen
+- Current job stage.
+- Selected component and required dimensions.
+- Available tools for the simulated activity.
+- Step instructions and safety reminders.
 - Progress indicator.
-- Access to relevant safety reminders.
 
-### Measurement Interface
+### Measurement Screen
 - Component name.
-- Required dimensions.
-- Measurement input.
-- Measurement unit (mm).
+- Required length, width, and thickness where applicable.
+- Input field and unit (mm).
 - Submit button.
-- Validation messages.
+- Clear validation and retry messages.
 
-### Results Interface
-- Completed activities.
-- Accuracy score.
-- Mistakes made.
+### Results Screen
+- Completed learning activities.
+- Accuracy and task completion.
+- Mistakes and retries.
+- Material usage summary.
 - Learning feedback.
-- Continue button.
 
-## 8. Input Validation and Error Handling
+## 9. Input Validation and Error Handling
 
-Measurement input must be validated before the player can continue.
+Measurement input must be validated before it is used or the player can proceed.
 
 | Input | Expected Behaviour |
 |---|---|
-| 450 | Accepted if 450 mm is required |
-| 45 | Show incorrect measurement message |
-| abc | Reject non-numeric input |
-| -450 | Reject negative measurement |
-| Empty | Request a measurement |
+| Correct positive number (e.g. 450) | Accept when it matches the required value |
+| Incorrect positive number (e.g. 45) | Explain the required measurement and allow retry |
+| Letters (e.g. abc) | Reject and request a number in millimetres |
+| Negative number (e.g. -450) | Reject and explain that a measurement cannot be negative |
+| Empty input | Request a measurement |
+| Extremely large value | Reject values outside the allowed range for the selected component |
+| Missing component data | Stop that activity and show that the job specification is incomplete |
 
-### Error Messages
+Example messages:
 
-**Non-numeric input:**
+- **Non-numeric:** "Invalid input. Please enter a number in millimetres."
+- **Negative:** "Measurement cannot be negative. Please enter a valid positive value."
+- **Empty:** "Measurement required. Please enter a value."
+- **Incorrect:** "Incorrect measurement. The required length is 450 mm. Please try again."
+- **Missing data:** "This component's specifications are incomplete. Please ask the supervisor to review the job."
 
-"Invalid input. Please enter a number in millimetres."
+The allowed measurement range and any acceptable tolerance must be defined with the client. The game must not silently accept invalid, missing, or out-of-range data.
 
-**Negative input:**
+## 10. Scoring and Progression
 
-"Measurement cannot be negative. Please enter a valid positive value."
+Players receive feedback based on:
 
-**Empty input:**
-
-"Measurement required. Please enter a value."
-
-**Incorrect measurement:**
-
-"Incorrect measurement. The required length is 450 mm. Please try again."
-
-Invalid inputs must not crash the game or allow the player to bypass the activity. The player should be able to correct the input and retry.
-
-## 9. Scoring and Progression
-
-Players will receive feedback based on their performance.
-
-Scoring will consider:
-
-- Correct material selection.
+- Correct material identification and selection.
+- Correct interpretation of the job specification.
 - Measurement accuracy.
-- Correct cutting dimensions.
-- Proper assembly order.
+- Following the guided cutting sequence.
+- Correct assembly order.
 - Completion of finishing activities.
-- Understanding of workshop safety.
+- Recognition of workshop safety practices.
 
-Players can retry activities to improve their performance. The scoring system will reward accuracy and understanding rather than speed alone.
+Players can retry learning activities. The scoring system should reward understanding and accuracy rather than speed alone. Any measurement tolerance or scoring weights require mentor/client approval.
 
-## 10. Visual and Audio Direction
+## 11. Visual and Audio Direction
 
 ### Visual Style
 
-The proposed visual direction is a clean, realistic 3D woodworking workshop.
-
-The environment will include:
-- Wooden workbenches.
-- Wood material samples.
-- Measuring tools.
-- Hand tools.
-- Furniture components.
-- Workshop storage and shelves.
-- Clearly marked safety equipment and safety information.
-
-The interface should remain simple and readable without distracting from the educational activities.
+The proposed direction is a clear, realistic 3D workshop with:
+- Workbenches and material storage.
+- Clearly labelled wood samples and stock.
+- Measuring tools and simulated hand tools.
+- Furniture components and assembly areas.
+- Clearly marked safety equipment.
+- Readable order, stock, and progress interfaces.
 
 ### Audio
 
-The game may include:
-- Background workshop ambience.
-- Interface interaction sounds.
-- Tool interaction sounds.
-- Correct and incorrect feedback sounds.
-- Short instructional audio where useful.
+Potential audio includes workshop ambience, interface feedback, simulated tool sounds, and short instructional voice or text prompts. Audio should support learning and must not replace important written instructions.
 
-## 11. Initial Project Scope
+## 12. Initial Project Scope
 
-The first playable version will focus on:
-
-- One woodworking workshop.
-- One wooden chair project.
-- Material selection.
-- A workshop safety briefing and basic safety-check activity.
+The first playable version is proposed to include:
+- One virtual workshop.
+- One wooden chair order.
+- A simple order specification and component cut list.
+- A small sample stock list and material-selection activity.
+- A safety briefing and hazard-check activity.
 - Measurement activities with input validation.
-- Basic guided cutting and assembly interactions.
+- Guided cutting and assembly interactions.
 - Sanding and finishing learning activities.
-- Basic scoring and progress tracking.
+- A basic quality checklist, score, and progress summary.
 
-Advanced machinery simulation, multiplayer, and additional furniture projects are outside the initial scope.
+Advanced machinery simulation, multiplayer, multiple furniture products, live inventory integration, and real business/order management are outside the initial scope.
 
-## 12. Assumptions Requiring Confirmation
+## 13. Design-Stage Performance and Security Considerations
+
+These are requirements to verify during implementation; they are not claims that a game build has already been profiled or security-tested.
+
+### Performance
+- Keep the first version limited to one workshop and one chair project.
+- Use appropriately sized textures and meshes, level-of-detail settings, and collision complexity for the target hardware.
+- Avoid unnecessary per-frame processing for static order, stock, and instruction data.
+- Load only the assets needed for the current workshop activity where practical.
+- Agree on target hardware and a frame-rate/memory budget with the mentor before implementation, then record profiling results on that hardware.
+
+### Security and Data Integrity
+- Validate all player-entered measurements and selections before using them.
+- Check required fields and valid ranges in furniture and stock records; do not continue with incomplete data.
+- Treat displayed order and stock data as read-only in the learning prototype unless editing is explicitly required.
+- Do not include passwords, API keys, personal customer information, or other secrets in the repository or game build.
+- If saving progress is added, store only the minimum learning data required and validate loaded data before using it.
+- Do not connect to a real inventory, customer database, or payment system in the initial prototype.
+
+## 14. Assumptions Requiring Confirmation
 
 The original project brief does not specify:
+- Target age group and educational level.
+- Approved woodworking curriculum and safety instructions.
+- Official WoodCraft product designs and component dimensions.
+- Real wood types, stock sizes, quantities, prices, and waste allowances.
+- Required platform and minimum hardware.
+- Client branding, visual references, or accessibility requirements.
+- Measurement tolerances and assessment criteria.
 
-- Target age group.
-- Exact woodworking curriculum.
-- Official WoodCraft material specifications.
-- Official furniture prices.
-- Required game platform.
-- Client branding and visual references.
-
-The sample furniture data and proposed gameplay should be reviewed with the mentor before implementation. Unreal Engine 5 and the 3D workshop presentation are also proposed design choices, not confirmed requirements.
+The proposed beginner audience, Unreal Engine 5, 3D workshop, chair project, sample data, and performance targets are design assumptions. The mentor/client should confirm them before implementation. Real workshop safety procedures must be reviewed by a qualified person.
 
 ---
 
