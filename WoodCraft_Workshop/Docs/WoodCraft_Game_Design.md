@@ -237,24 +237,36 @@ The first playable version is proposed to include:
 
 Advanced machinery simulation, multiplayer, multiple furniture products, live inventory integration, and real business/order management are outside the initial scope.
 
-## 13. Design-Stage Performance and Security Considerations
+## 13. Design-Stage Performance and Security Checks
 
-These are requirements to verify during implementation; they are not claims that a game build has already been profiled or security-tested.
+The following written budgets and rules define what the prototype should meet. They are design-stage checks, not claims that runtime profiling or implementation security testing has already been performed.
 
-### Performance
-- Keep the first version limited to one workshop and one chair project.
-- Use appropriately sized textures and meshes, level-of-detail settings, and collision complexity for the target hardware.
-- Avoid unnecessary per-frame processing for static order, stock, and instruction data.
-- Load only the assets needed for the current workshop activity where practical.
-- Define a target hardware profile and frame-rate/memory budget for the prototype, then record profiling results on that hardware.
+### Performance Budget
 
-### Security and Data Integrity
-- Validate all player-entered measurements and selections before using them.
-- Check required fields and valid ranges in furniture and stock records; do not continue with incomplete data.
-- Treat displayed order and stock data as read-only in the learning prototype unless editing is explicitly required.
-- Do not include passwords, API keys, personal customer information, or other secrets in the repository or game build.
-- If saving progress is added, store only the minimum learning data required and validate loaded data before using it.
-- Do not connect to a real inventory, customer database, or payment system in the initial prototype.
+**Target:** 60 frames per second at 1920 × 1080 on the prototype's eventual minimum-specification PC. This is a provisional design target because the project brief does not specify hardware.
+
+- **Frame time:** Allow approximately 16.7 milliseconds for each frame at 60 FPS. Rendering, game logic, physics, and other per-frame work must fit within this total.
+- **Workshop scene load:** Budget for up to 150 visible static mesh actors in the workshop, including benches, shelves, boards, and background props.
+- **Interactive objects:** Limit the scene to approximately 25 active interactive objects at one time, such as selectable wood, tools, and chair components. Keep other props static and avoid unnecessary Tick updates.
+- **Dynamic objects:** Aim for no more than 10 physics-simulated objects active simultaneously during the guided activity.
+- **Loading plan:** Load the core workshop environment when the workshop level opens. Load activity-specific assets when the player enters that activity, and release assets no longer needed when leaving it. Do not introduce asset loading during a measurement submission or other immediate input interaction.
+- **Design check:** Review the planned scene against these object limits and confirm that static objects do not require per-frame updates. During implementation, profile on the chosen minimum-specification PC and check whether the 16.7 ms frame-time target is met.
+
+These counts are initial design limits for keeping the first version manageable; they can be revised if profiling shows a need.
+
+### Security and Stock-Data Integrity
+
+The prototype's stock data is read-only sample data stored in a local data file. It is not connected to a live company inventory or customer system.
+
+- **Required stock fields:** Each record must contain a unique stock ID, wood type, stock description or dimensions, available quantity, and unit cost.
+- **Field validation:** Stock IDs and wood types must not be empty. Dimensions must be valid positive numbers. Available quantity must be a non-negative whole number. Unit cost must be a valid non-negative number.
+- **Record validation:** Reject duplicate stock IDs, missing required fields, malformed values, and records with invalid ranges. Do not treat an invalid record as available stock.
+- **Failure behaviour:** If the stock file cannot be read, or a required record is missing or invalid, stop the affected order and show a clear message identifying the problem. Do not silently skip the record, assume stock is available, or crash.
+- **Input safety:** Validate player-entered measurements and selections before using them. Do not trust values merely because they came from a saved file or user interface.
+- **Data protection:** Keep the sample stock file read-only during gameplay. Do not store passwords, API keys, personal customer information, or other secrets in the repository or build.
+- **Future save data:** If progress saving is added, store only the learning data needed and validate it when loading.
+
+**Design review check:** Inspect the sample stock file and confirm that its required fields, value rules, duplicate-ID handling, and failure behaviour are defined. Runtime file-reading and tampering tests will be performed during implementation.
 
 ---
 
