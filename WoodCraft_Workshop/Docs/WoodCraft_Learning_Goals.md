@@ -70,7 +70,7 @@ The following values are illustrative game-design data, not official WoodCraft F
 | Chair back support | 400 | mm |
 | Chair cross support | 350 | mm |
 
-These example dimensions will be reviewed before implementation.
+These example dimensions are fictional prototype data and are not verified manufacturing specifications.
 
 ## 6. Assessment and Scoring
 
@@ -108,7 +108,7 @@ The proposed initial version includes:
 
 Advanced furniture manufacturing, multiplayer features and complex machinery simulation are outside the initial scope.
 
-## 9. Assumptions Requiring Confirmation
+## 9. Design Assumptions and Limitations
 
 The original project brief does not specify:
 
@@ -118,7 +118,7 @@ The original project brief does not specify:
 - Target platform.
 - Client branding and visual references.
 
-These details should be confirmed with the mentor or client before expanding the project.
+For this prototype, the beginner audience, initial chair project, and six learning areas define the current scope. Any additional products, curriculum content, platform requirements, or branding are outside the current design unless explicitly added to the project scope.
 
 ---
 
