@@ -4,13 +4,11 @@ An educational game project for WoodCraft Furniture.
 
 **Developer:** Hashir Ahmed  
 **Project:** Educational Game Development  
-**Current Stage:** Task 2 – Design (documentation prepared for review)
+**Current Stage:** Task 2 – Design (design documents prepared; mentor review and approval pending)
 
 ## Project Overview
 
-WoodCraft Workshop is a proposed educational game that introduces beginners to woodworking and furniture manufacturing through interactive learning activities.
-
-The initial concept focuses on making a wooden chair in a virtual woodworking workshop.
+WoodCraft Workshop is a proposed educational game that introduces beginners to woodworking and furniture manufacturing through a guided workshop order. The first learning project is a wooden chair.
 
 ## Task 1 – Learning Goals
 
@@ -23,34 +21,38 @@ Task 1 established six proposed learning areas:
 5. Surface Finishing
 6. Workshop Safety
 
-See [WoodCraft_Learning_Goals.md](Docs/WoodCraft_Learning_Goals.md) for the learning outcomes and activities.
+See [WoodCraft_Learning_Goals.md](Docs/WoodCraft_Learning_Goals.md).
 
-## Task 2 – Game Design
+## Task 2 – Design Deliverables
 
-Task 2 turns the learning goals into a proposed game concept, gameplay flow, interface, sample furniture data, and input-validation rules.
+- [Game Design Document](Docs/WoodCraft_Game_Design.md) – learning-goal mapping, furniture-maker workflow, first two minutes, sample job order, component cut list, sample stock records, UI, validation, scoring, scope, and performance/security considerations.
+- [Task 2 Design Test Plan](Tests/Task2_Design_Test_Plan.md) – design-review checks and planned gameplay, performance, security, and data-integrity tests.
 
-### Deliverables
+## How to Review
 
-- [Game Design Document](Docs/WoodCraft_Game_Design.md) – game overview, first two minutes, furniture data, gameplay flow, UI, validation, scoring, visual direction, scope, and assumptions.
-- [Task 2 Design Test Plan](Tests/Task2_Design_Test_Plan.md) – design-review checks and planned normal-path and failure-path tests.
+1. Read the [Task 1 Learning Goals](Docs/WoodCraft_Learning_Goals.md).
+2. Read the [Task 2 Game Design Document](Docs/WoodCraft_Game_Design.md).
+3. Review the [Task 2 Design Test Plan](Tests/Task2_Design_Test_Plan.md).
+4. Check that each of the six learning goals maps to a proposed activity.
+5. Review the sample order, cut list, stock data, and workflow. All furniture dimensions, quantities, and costs are illustrative and require client confirmation.
+6. Review the planned tests and their execution status.
 
-### How to Run
+## How to Run
 
-There is no playable game or executable in the current documentation stage.
+There is currently no playable game, executable, or live gameplay demo. This repository publishes the project documentation for review. Unreal Engine 5 is a proposed engine for later implementation.
 
-1. Open this repository on GitHub.
-2. Open the `WoodCraft_Workshop` project folder.
-3. Open `Docs/WoodCraft_Game_Design.md` to review the proposed design.
-4. Open `Tests/Task2_Design_Test_Plan.md` to review the planned checks.
+## Task 2 Completion Checklist
 
-### How to Check
-
-1. Compare the game activities with the six learning goals in Task 1.
-2. Review the chair components, wood types, dimensions, quantities, and illustrative prices in the design document.
-3. Check the first two minutes and the proposed gameplay sequence.
-4. Review the measurement rules for correct, incorrect, empty, non-numeric, and negative input.
-5. Check that the test plan includes both normal and failure scenarios.
-6. Confirm that sample furniture values are clearly labelled as examples, not official WoodCraft specifications.
+| Requirement | Current Status | Evidence / Remaining Work |
+|---|---|---|
+| Build on Task 1 learning goals | Documented | Six goals mapped to gameplay activities in the GDD |
+| Design around a furniture-making workflow | Documented as a proposal | Order, job specification, stock check, inspection, cut list, safety, production, and final inspection |
+| Include realistic sample data | Example data added; client validation pending | Sample chair cut list and stock records; replace/confirm with WoodCraft data |
+| Test plan | Prepared | Design, gameplay, performance, security, and data-integrity test cases |
+| Performance checks | Planned; not executed | Requires an Unreal build, agreed target hardware, and profiling |
+| Security/data-integrity checks | Planned; not executed | Requires implementation and repository/build review |
+| Published result | Documentation published | GitHub repository is public; no playable build or demo yet |
+| Mentor/client review | Pending | Confirm assumptions, dimensions, stock, costs, tolerances, platform, and curriculum |
 
 ## Project Structure
 
@@ -67,22 +69,16 @@ WoodCraft-Workshop/
         └── Task2_Design_Test_Plan.md
 ```
 
-## Testing
+## Testing Status
 
-Task 1 and Task 2 are documentation and design stages. Their test plans are manual review checklists; they are not automated tests, and the proposed gameplay has not yet been implemented.
-
-## Technology
-
-- Unreal Engine 5 (proposed for later game development).
-- Markdown for project documentation.
-- GitHub for version control.
+Task 1 and Task 2 are documentation/design stages. The test plans are manual review and future build-verification plans; they are not automated tests. Gameplay, performance, and implementation security checks have not been executed because no playable build exists.
 
 ## Assumptions and Limitations
 
-The original project brief does not specify the target age group, exact curriculum, platform, engine, or official furniture specifications. The proposed beginner audience, Unreal Engine direction, 3D workshop, chair design, and sample prices/dimensions require mentor or client confirmation before implementation.
+The original project brief does not specify the target age group, exact curriculum, platform, engine, official furniture specifications, stock records, prices, or hardware requirements. The beginner audience, Unreal Engine 5, 3D workshop, chair design, and all sample furniture data are proposed assumptions that require mentor/client confirmation. Real workshop safety instructions must be reviewed by a qualified person.
 
 ## Next Stage
 
-After the Task 2 design is reviewed and approved, the next stage is to plan and implement the core gameplay mechanics.
+Submit Task 2 for mentor review. After approval and confirmation of the outstanding assumptions, plan and implement the core gameplay mechanics for Task 3.
 
 **Developer:** Hashir Ahmed
