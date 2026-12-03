@@ -34,7 +34,7 @@ See [WoodCraft_Learning_Goals.md](Docs/WoodCraft_Learning_Goals.md).
 2. Read the [Task 2 Game Design Document](Docs/WoodCraft_Game_Design.md).
 3. Review the [Task 2 Design Test Plan](Tests/Task2_Design_Test_Plan.md).
 4. Check that each of the six learning goals maps to a proposed activity.
-5. Review the sample order, cut list, stock data, and workflow. All furniture dimensions, quantities, and costs are illustrative and require client confirmation.
+5. Review the sample order, cut list, stock data, and workflow. All furniture dimensions, quantities, and costs are fictional sample data created for this prototype.
 6. Review the planned tests and their execution status.
 
 ## How to Run
@@ -47,7 +47,7 @@ The Task 2 published result is this public GitHub repository. It contains the Ga
 |---|---|---|
 | Build on Task 1 learning goals | Documented | Six goals mapped to gameplay activities in the GDD |
 | Design around a furniture-making workflow | Documented as a proposal | Order, job specification, stock check, inspection, cut list, safety, production, and final inspection |
-| Include realistic sample data | Example data added; client validation pending | Sample chair cut list and stock records; replace/confirm with WoodCraft data |
+| Include realistic sample data | Fictional example data added for the prototype | Sample chair cut list and stock records; values demonstrate the proposed data structure and gameplay |
 | Test plan | Prepared | Design, gameplay, performance, security, and data-integrity test cases |
 | Performance checks | Planned; not executed | Requires an Unreal build, agreed target hardware, and profiling |
 | Security/data-integrity checks | Planned; not executed | Requires implementation and repository/build review |
@@ -74,10 +74,10 @@ Task 1 and Task 2 are documentation/design stages. The test plans are manual rev
 
 ## Assumptions and Limitations
 
-The original project brief does not specify the target age group, exact curriculum, platform, engine, official furniture specifications, stock records, prices, or hardware requirements. The beginner audience, Unreal Engine 5, 3D workshop, chair design, and all sample furniture data are proposed assumptions that require mentor/client confirmation. Real workshop safety instructions must be reviewed by a qualified person.
+The original project brief does not specify the target age group, exact curriculum, platform, engine, official furniture specifications, stock records, prices, or hardware requirements. This prototype uses a proposed beginner audience, Unreal Engine 5, a 3D workshop, a wooden chair, and fictional sample furniture data to demonstrate the learning activities and gameplay flow. These are project design choices, not verified company specifications. Real workshop safety instructions must be reviewed by a qualified person before being used outside the simulation.
 
 ## Next Stage
 
-Use the completed design as the basis for Task 3. Confirm outstanding assumptions about dimensions, stock, costs, tolerances, platform, and curriculum before those details are used in implementation.
+Use the completed design as the basis for Task 3. Keep the prototype's sample dimensions, stock, costs, and tolerances clearly labelled as illustrative, and define the chosen platform and curriculum scope as implementation proceeds.
 
 **Developer:** Hashir Ahmed
