@@ -3,7 +3,7 @@
 **Project:** WoodCraft Workshop  
 **Task:** Task 2 – Design  
 **Developer:** Hashir Ahmed  
-**Version:** 1.2
+**Version:** 1.3
 
 ## 1. Purpose
 
@@ -24,7 +24,7 @@ A planned test is not evidence that the feature has already been built or passed
 | TC-03 | Design review | Review the proposed furniture-maker workflow | The order, specification, stock check, material inspection, cut list, safety check, production activities, and final inspection appear in a logical sequence. |
 | TC-04 | Design review | Review the sample chair cut list | Each component has a material, length, width, thickness, and quantity. Values are labelled as illustrative. |
 | TC-05 | Design review | Review stock-shortage handling | The design identifies insufficient or missing material and does not allow the order to proceed as if stock were available. |
-| TC-06 | Design review | Review sample cost information | Example costs are labelled illustrative and the document explains that the cost model needs reconciliation with approved stock units and waste rules. |
+| TC-06 | Design review | Review sample cost information | Example costs are labelled as fictional prototype data, and the document explains that the sample cost breakdown is simplified and not calculated from the sample stock table. |
 | TC-07 | Build verification | Enter the correct measurement, such as 450 mm | Accept only when it matches the required component measurement and allowed tolerance. |
 | TC-08 | Build verification | Enter an incorrect positive measurement, such as 45 mm | Show the required measurement and allow the player to retry. |
 | TC-09 | Build verification | Submit an empty measurement | Request a value and do not advance. |
@@ -37,11 +37,11 @@ A planned test is not evidence that the feature has already been built or passed
 
 ## 3. Performance Checks
 
-These checks cannot be completed until an Unreal build exists and target hardware is agreed.
+These checks can be performed once an Unreal build exists. Record the hardware specifications used for each performance test.
 
 | Test ID | Type | Test Scenario | Expected Result |
 |---|---|---|---|
-| TC-16 | Build verification | Profile the workshop on the agreed target hardware | Record frame rate, frame-time spikes, memory use, and test conditions; compare results with a target budget agreed with the mentor. |
+| TC-16 | Build verification | Profile the workshop on the agreed target hardware | Record frame rate, frame-time spikes, memory use, hardware specifications, and test conditions; compare results with the prototype's documented performance targets. |
 | TC-17 | Build verification | Inspect workshop meshes, textures, materials, and collision | Assets use suitable levels of detail, texture sizes, and collision complexity for the target hardware. |
 | TC-18 | Build verification | Observe performance while moving between workshop activities | No avoidable repeated loading or unnecessary per-frame work causes noticeable stutter. |
 | TC-19 | Build verification | Check resource use after repeated activity transitions | Memory use remains stable; unused assets are released or managed appropriately. |
@@ -68,7 +68,7 @@ The game must:
 - Show a stock-shortage message rather than pretending required materials are available.
 - Avoid exposing secrets or private customer data.
 
-The measurement tolerance and allowed range must be agreed with the client before implementation.
+For this prototype, measurements must match the required sample value exactly. Reject negative, empty, non-numeric, and out-of-range values.
 
 ## 6. Test Execution Status
 
@@ -76,9 +76,9 @@ No playable game build exists at this stage. Therefore, the build-verification t
 
 | Test IDs | Current Status | When to Execute |
 |---|---|---|
-| TC-01 to TC-06 | Pending design review | During mentor review of Task 2 |
+| TC-01 to TC-06 | Ready for document review | Check against the Task 1 learning goals and the current Game Design Document |
 | TC-07 to TC-15 | Not yet executed | After the relevant gameplay is implemented |
-| TC-16 to TC-19 | Not yet executed | After a build exists and target hardware/budgets are agreed |
+| TC-16 to TC-19 | Not yet executed | After a build exists; record the test hardware and compare results with the prototype's documented performance targets |
 | TC-20 to TC-21 | Not yet executed | After input and data systems are implemented |
 | TC-22 | Can be reviewed now and at each major update | During repository review |
 | TC-23 to TC-24 | Not yet executed | If protected data and save systems are implemented |
