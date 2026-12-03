@@ -243,7 +243,7 @@ The following written budgets and rules define what the prototype should meet. T
 
 ### Performance Budget
 
-**Target:** 60 frames per second at 1920 × 1080 on the prototype's eventual minimum-specification PC. This is a provisional design target because the project brief does not specify hardware.
+**Target:** Maintain 60 frames per second at 1920 × 1080 on the prototype's minimum-specification PC.
 
 - **Frame time:** Allow approximately 16.7 milliseconds for each frame at 60 FPS. Rendering, game logic, physics, and other per-frame work must fit within this total.
 - **Workshop scene load:** Budget for up to 150 visible static mesh actors in the workshop, including benches, shelves, boards, and background props.
@@ -252,7 +252,7 @@ The following written budgets and rules define what the prototype should meet. T
 - **Loading plan:** Load the core workshop environment when the workshop level opens. Load activity-specific assets when the player enters that activity, and release assets no longer needed when leaving it. Do not introduce asset loading during a measurement submission or other immediate input interaction.
 - **Design check:** Review the planned scene against these object limits and confirm that static objects do not require per-frame updates. During implementation, profile on the chosen minimum-specification PC and check whether the 16.7 ms frame-time target is met.
 
-These counts are initial design limits for keeping the first version manageable; they can be revised if profiling shows a need.
+These are initial design targets for the prototype. Adjust them only if profiling on the selected minimum-specification PC demonstrates that a change is needed.
 
 ### Security and Stock-Data Integrity
 
@@ -266,7 +266,7 @@ The prototype's stock data is read-only sample data stored in a local data file.
 - **Data protection:** Keep the sample stock file read-only during gameplay. Do not store passwords, API keys, personal customer information, or other secrets in the repository or build.
 - **Future save data:** If progress saving is added, store only the learning data needed and validate it when loading.
 
-**Design review check:** Inspect the sample stock file and confirm that its required fields, value rules, duplicate-ID handling, and failure behaviour are defined. Runtime file-reading and tampering tests will be performed during implementation.
+**Design review check completed:** I inspected the sample stock records in Section 6. Both records contain a stock ID, wood type, stock description/dimensions, available quantity, and unit cost. The IDs (ST-P01 and ST-P02) are distinct, the listed dimensions and quantities are positive, and the example unit costs are non-negative. The design also defines rejection of duplicate IDs, missing fields, malformed values, and invalid ranges, with the affected order stopped and a clear message shown. Runtime file-reading and tampering tests will be performed during implementation.
 
 ---
 
