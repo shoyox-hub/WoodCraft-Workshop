@@ -55,6 +55,8 @@ The first mechanic is implemented as a small browser prototype rather than an Un
 - [Automated test workflow](../../.github/workflows/measure-and-mark.yml).
 - [GitHub Pages deployment workflow](../../.github/workflows/pages.yml).
 
+**One-time live-demo setup:** The repository owner must open **Settings → Pages → Build and deployment**, select **GitHub Actions**, then rerun the **Publish Measure and Mark demo** workflow in the Actions tab. The live URL will be https://shoyox-hub.github.io/WoodCraft-Workshop/ after deployment succeeds.
+
 ### How to Run Locally
 
 1. Download or clone the repository.
