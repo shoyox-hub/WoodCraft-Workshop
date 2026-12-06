@@ -4,7 +4,7 @@ An educational game project for WoodCraft Furniture.
 
 **Developer:** Hashir Ahmed  
 **Project:** Educational Game Development  
-**Current Stage:** Task 2 – Design (design documentation and test plans published)
+**Current Stage:** Task 3 – Mechanics (mechanics design documentation and test plan published)
 
 ## Project Overview
 
@@ -28,30 +28,38 @@ See [WoodCraft_Learning_Goals.md](Docs/WoodCraft_Learning_Goals.md).
 - [Game Design Document](Docs/WoodCraft_Game_Design.md) – learning-goal mapping, furniture-maker workflow, first two minutes, sample job order, component cut list, sample stock records, UI, validation, scoring, scope, and performance/security considerations.
 - [Task 2 Design Test Plan](Tests/Task2_Design_Test_Plan.md) – design-review checks and planned gameplay, performance, security, and data-integrity tests.
 
+## Task 3 – Mechanics Deliverables
+
+- [Mechanics Design Document](Docs/WoodCraft_Mechanics_Design.md) – player actions, progression states, rules, feedback, and failure handling for order review, wood selection, safety, measuring, guided cutting, assembly, finishing, and final inspection.
+- [Task 3 Mechanics Test Plan](Tests/Task3_Mechanics_Test_Plan.md) – design-review cases and planned main-path, failure-path, performance, and security/data-integrity build tests.
+
 ## How to Review
 
 1. Read the [Task 1 Learning Goals](Docs/WoodCraft_Learning_Goals.md).
 2. Read the [Task 2 Game Design Document](Docs/WoodCraft_Game_Design.md).
 3. Review the [Task 2 Design Test Plan](Tests/Task2_Design_Test_Plan.md).
-4. Check that each of the six learning goals maps to a proposed activity.
-5. Review the sample order, cut list, stock data, and workflow. All furniture dimensions, quantities, and costs are fictional sample data created for this prototype.
-6. Review the planned tests and their execution status.
+4. Read the [Task 3 Mechanics Design Document](Docs/WoodCraft_Mechanics_Design.md).
+5. Review the [Task 3 Mechanics Test Plan](Tests/Task3_Mechanics_Test_Plan.md).
+6. Check that each mechanic supports a Task 1 learning goal and follows the Task 2 furniture-making workflow.
+7. Check that the order, stock IDs, cut-list dimensions, quantities, and example costs match the Task 2 sample data. All furniture data is fictional sample data created for this prototype.
+8. Review the test cases and their execution status.
 
 ## How to Run
 
-The Task 2 deliverable is a set of design documents in this repository. Read the [Task 1 Learning Goals](Docs/WoodCraft_Learning_Goals.md), then the [Task 2 Game Design Document](Docs/WoodCraft_Game_Design.md), and use the [Task 2 Design Test Plan](Tests/Task2_Design_Test_Plan.md) to review the design checks. The [Task 1 Test Plan](Tests/Task1_Test_Plan.md) records the checks for the learning-goals deliverable.
+The current Task 3 deliverable is a set of design documents and a written test plan; it is not a playable game build. Read the Task 1 Learning Goals and Task 2 Game Design Document first, then read the Task 3 Mechanics Design Document. Use the Task 3 Mechanics Test Plan to review the defined design checks and the build tests planned for later implementation.
 
-## Task 2 Completion Checklist
+## Task 3 Completion Checklist
 
 | Requirement | Current Status | Evidence / Remaining Work |
 |---|---|---|
-| Build on Task 1 learning goals | Documented | Six goals mapped to gameplay activities in the GDD |
-| Design around a furniture-making workflow | Documented as a proposal | Order, job specification, stock check, inspection, cut list, safety, production, and final inspection |
-| Include realistic sample data | Fictional example data added for the prototype | Sample chair cut list and stock records; values demonstrate the proposed data structure and gameplay |
-| Test plan | Prepared | Design, gameplay, performance, security, and data-integrity test cases |
-| Performance design | Completed | GDD specifies the 60 FPS target, 16.7 ms frame budget, workshop object limits, and asset-loading plan |
-| Security and data-integrity design | Completed | GDD specifies stock-file fields, validation rules, duplicate-ID handling, and clear failure behaviour |
-| Published result | Documentation published | GitHub repository is public; no playable build or demo yet |
+| Build on earlier project tasks | Documented | Mechanics follow the six Task 1 learning goals and Task 2 workflow |
+| Define realistic furniture-making mechanics | Documented | Order review, stock selection, safety, measuring, guided cutting, assembly, finishing, and inspection |
+| Use realistic sample data | Included as fictional prototype data | Reuses WC-001, Pine stock records ST-P01/ST-P02, and the Task 2 chair cut list |
+| Handle wrong or empty input | Rules documented | Measurement validation, clear feedback, retries, and stop behaviour for incomplete records |
+| Test plan | Prepared | Design reviews plus main-path and failure-path build tests |
+| Performance checks | Design targets documented | Retains the 60 FPS / 16.7 ms target and defines event-driven interaction and profiling checks |
+| Security and data-integrity checks | Design rules documented | Read-only reference data, field validation, safe failure behaviour, and repository secret checks |
+| Published result | Documentation published | Public GitHub repository; no playable Unreal build or live demo yet |
 
 ## Project Structure
 
@@ -62,15 +70,17 @@ WoodCraft-Workshop/
     ├── README.md
     ├── Docs/
     │   ├── WoodCraft_Learning_Goals.md
-    │   └── WoodCraft_Game_Design.md
+    │   ├── WoodCraft_Game_Design.md
+    │   └── WoodCraft_Mechanics_Design.md
     └── Tests/
         ├── Task1_Test_Plan.md
-        └── Task2_Design_Test_Plan.md
+        ├── Task2_Design_Test_Plan.md
+        └── Task3_Mechanics_Test_Plan.md
 ```
 
 ## Testing Status
 
-Task 1 and Task 2 design deliverables are complete. The test plans include design reviews that can be checked against the documents and build-verification cases for later implementation. Runtime performance profiling, gameplay checks, and implementation-level security tests belong to the implementation stage and will be carried out once a playable build exists.
+Task 1 and Task 2 documentation deliverables are complete. The Task 3 mechanics document and written test plan are published for review. Task 3 design-review cases can be checked against the documents now. Gameplay, failure-path, runtime performance, and implementation-level security tests have not been executed because no playable Unreal Engine build is included in this documentation deliverable. Those build-verification tests must be run once the relevant mechanics are implemented.
 
 ## Assumptions and Limitations
 
@@ -78,6 +88,6 @@ The original project brief does not specify the target age group, exact curricul
 
 ## Next Stage
 
-Use the completed design as the basis for Task 3. Keep the prototype's sample dimensions, stock, costs, and tolerances clearly labelled as illustrative, and define the chosen platform and curriculum scope as implementation proceeds. A playable game build will be produced during implementation in a later task.
+Use the Task 3 mechanics as the basis for implementation. Keep the sample dimensions, stock, costs, and mechanics clearly labelled as illustrative. Implement the guided interactions in Unreal Engine and execute the build-verification tests before claiming runtime results.
 
 **Developer:** Hashir Ahmed
