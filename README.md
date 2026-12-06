@@ -6,7 +6,7 @@ The project documentation is located in the [WoodCraft_Workshop](WoodCraft_Works
 
 ## Current Stage
 
-Task 3 – Mechanics. The public GitHub repository contains the learning goals, game design, mechanics design, and written test plans. The current Task 3 deliverable is documentation, not a playable Unreal Engine build.
+Task 3 – Mechanics. A playable browser prototype for the Measure and Mark mechanic is now included, with automated validation tests and a GitHub Pages deployment workflow. The prototype uses the fictional sample data from the Task 2 cut list and stock record.
 
 ## Review the Project
 
@@ -21,3 +21,14 @@ Task 3 – Mechanics. The public GitHub repository contains the learning goals, 
 ## Technology
 
 Unreal Engine 5 is the proposed development platform for later implementation. GitHub is used for version control and Markdown is used for project documentation.
+
+
+## Task 3 Playable Prototype
+
+- [Open the Measure and Mark prototype source](WoodCraft_Workshop/Prototype/MeasureAndMark/index.html).
+- [View the automated test file](WoodCraft_Workshop/Tests/measurement.test.js).
+- [View the recorded test output](WoodCraft_Workshop/Tests/test-results.txt).
+- [View the test workflow](.github/workflows/measure-and-mark.yml).
+- [View the GitHub Pages deployment workflow](.github/workflows/pages.yml).
+
+The live demo is published through GitHub Pages after the deployment workflow completes.
