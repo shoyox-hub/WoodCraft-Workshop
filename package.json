@@ -1,0 +1,1 @@
+{"name":"woodcraft-measure-and-mark","version":"1.0.0","private":true,"description":"Interactive Measure and Mark mechanic for WoodCraft Workshop Task 3","scripts":{"test":"node --test WoodCraft_Workshop/Tests/measurement.test.js"}}
