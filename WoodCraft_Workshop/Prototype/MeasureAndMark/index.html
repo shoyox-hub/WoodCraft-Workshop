@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#344532"><meta name="description" content="WoodCraft Workshop: check whether a chair-leg cut fits the available Pine board stock.">
+<title>Measure & Mark | WoodCraft Workshop</title>
+<link rel="stylesheet" href="style.css"><script src="measurement.js" defer></script><script src="app.js" defer></script>
+</head>
+<body>
+<main class="page-shell">
+<header class="topbar">
+<a class="brand" href="#main" aria-label="WoodCraft Workshop home"><span class="brand-mark" aria-hidden="true">✦</span><span><strong>WoodCraft</strong><small>WORKSHOP</small></span></a>
+<div class="stage-pill"><span class="stage-dot"></span> LEARNING ACTIVITY <b>01 / 06</b></div>
+</header>
+<section class="workshop-scene" aria-label="Measure and Mark activity">
+<div class="scene-copy"><span class="eyebrow">WOODCRAFT FURNITURE · ORDER WC-001</span><h1>Measure <em>&</em> Mark</h1><p class="intro">A good build starts with an accurate measurement. Check that your cut can be made from the board before moving on.</p><div class="progress-track" aria-label="Activity progress"><span></span></div><p class="progress-label">YOUR FIRST CUT <b>MEASUREMENT</b></p></div>
+<section class="activity-card" id="main" aria-labelledby="card-title">
+<div class="card-topline"><span class="wood-icon" aria-hidden="true">▤</span><span class="card-kicker">CUTTING PLAN</span><span class="order-tag">WC-001</span></div>
+<h2 id="card-title">Check your cut length</h2><p class="card-description">Use the sample chair-leg cut list and Pine board stock from the project design.</p>
+<div class="data-strip"><div><span class="data-label">COMPONENT</span><strong>Chair leg</strong><small>4 required per chair</small></div><div><span class="data-label">MATERIAL</span><strong>Pine</strong><small>Stock ID: ST-P01</small></div></div>
+<form id="measurement-form" novalidate>
+<div class="field-grid">
+<label class="field" for="cut-length"><span>Cut length <small>mm</small></span><input id="cut-length" name="cutLength" type="text" inputmode="decimal" autocomplete="off" value="450" aria-describedby="cut-help"><small class="field-help" id="cut-help">Task 2 cut list: chair legs are 450 mm long.</small></label>
+<label class="field" for="stock-length"><span>Stock length <small>mm</small></span><input id="stock-length" name="stockLength" type="text" inputmode="decimal" autocomplete="off" value="2400" aria-describedby="stock-help"><small class="field-help" id="stock-help">Task 2 stock ST-P01: Pine board, 2400 mm long.</small></label>
+</div>
+<button class="check-button" type="submit"><span aria-hidden="true">✓</span> CHECK CUT AGAINST STOCK</button>
+</form>
+<div class="result-panel idle" id="result" role="status" aria-live="polite"><span class="result-icon" id="result-icon" aria-hidden="true">✦</span><div><strong id="result-title">Ready to check</strong><p id="result-message">Enter the cut and stock lengths, then check whether the cut fits.</p></div></div>
+<p class="sample-note">Illustrative learning data only · Not an official manufacturing specification.</p>
+</section>
+<div class="decor decor-left" aria-hidden="true"><span>✎</span><small>PLAN<br>CAREFULLY</small></div><div class="decor decor-right" aria-hidden="true"><span>〰</span><small>MEASURE<br>TWICE</small></div>
+</section>
+<footer class="footer"><span>WOODCRAFT WORKSHOP</span><span>LEARN · MEASURE · BUILD</span><span>MADE FOR TASK 3 — MECHANICS</span></footer>
+</main>
+</body></html>
