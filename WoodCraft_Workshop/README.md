@@ -75,23 +75,34 @@ The page uses a simple stylized workshop-inspired interface. Its two editable in
 | Test plan | Executed for this mechanic | Node.js tests cover pass, fail, and invalid input cases; see Tests/test-results.txt |
 | Performance checks | Design targets documented | Retains the 60 FPS / 16.7 ms target and defines event-driven interaction and profiling checks |
 | Security and data-integrity checks | Design rules documented | Read-only reference data, field validation, safe failure behaviour, and repository secret checks |
-| Published result | Prototype source published; Pages deployment configured | Browser prototype is in the repository; live URL becomes active after the Pages workflow succeeds |
+| Published result | Prototype source published; Pages deployment configured | Browser prototype is in the repository; live URL pending one-time repository Pages enablement by the repository owner |
 
 ## Project Structure
 
 ```text
 WoodCraft-Workshop/
 ├── README.md
+├── package.json
+├── .github/workflows/
+│   ├── measure-and-mark.yml
+│   └── pages.yml
 └── WoodCraft_Workshop/
     ├── README.md
     ├── Docs/
     │   ├── WoodCraft_Learning_Goals.md
     │   ├── WoodCraft_Game_Design.md
     │   └── WoodCraft_Mechanics_Design.md
+    ├── Prototype/MeasureAndMark/
+    │   ├── index.html
+    │   ├── style.css
+    │   ├── app.js
+    │   └── measurement.js
     └── Tests/
         ├── Task1_Test_Plan.md
         ├── Task2_Design_Test_Plan.md
-        └── Task3_Mechanics_Test_Plan.md
+        ├── Task3_Mechanics_Test_Plan.md
+        ├── measurement.test.js
+        └── test-results.txt
 ```
 
 ## Testing Status
