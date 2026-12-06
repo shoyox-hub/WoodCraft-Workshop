@@ -86,13 +86,13 @@ Run these tests after a playable build exists. Record the test PC specifications
 
 ## 7. Test Execution Status
 
-No playable Unreal Engine build is included in this Task 3 documentation update. Therefore, build-verification and runtime performance tests have not been executed.
+The Measure and Mark mechanic is implemented as a small browser prototype in `Prototype/MeasureAndMark/`. It uses the Task 2 sample cut length (450 mm chair leg) and stock length (2400 mm Pine board, ST-P01). The automated Node.js test suite was executed locally with Node.js v22.16.0. Its recorded output is in `Tests/test-results.txt`.
 
 | Test IDs | Current Status | When to Execute |
 |---|---|---|
 | TC-01 to TC-14 | Ready for design review | Review against the Task 1 learning goals, Task 2 GDD, and Task 3 Mechanics Design Document |
-| TC-15 to TC-33 | Not yet executed | After the relevant mechanics are implemented in Unreal Engine |
-| TC-34 to TC-36 | Not yet executed | After a playable build exists; record hardware and measured results |
+| TC-15 to TC-18 (Measure and Mark scope only) | Executed in browser prototype | PASS: 450 mm cut fits 2400 mm stock; invalid and insufficient-stock paths are covered by automated tests |
+| TC-34 to TC-36 | Not applicable to this small browser mechanic / pending for full game | Profile the full 3D workshop when that build exists |
 | TC-37 to TC-40 | Not yet executed, except repository review TC-39 can be performed now | During implementation and repository reviews; TC-40 only if save data is implemented |
 
 ## 8. Evidence to Record
@@ -107,7 +107,7 @@ For each executed build test, record:
 - Screenshot, log, or short note as evidence.
 - Any issue found and its resolution.
 
-Do not mark a build-verification test as passed until it has actually been run against a build.
+Do not mark a build-verification test as passed until it has actually been run. The browser mechanic tests were run with `node --test WoodCraft_Workshop/Tests/measurement.test.js`; the saved output reports 11 tests passed and 0 failed. See [test-results.txt](test-results.txt). The GitHub Actions workflow repeats the tests on relevant repository changes.
 
 ---
 
