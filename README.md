@@ -31,4 +31,4 @@ Unreal Engine 5 is the proposed development platform for later implementation. G
 - [View the test workflow](.github/workflows/measure-and-mark.yml).
 - [View the GitHub Pages deployment workflow](.github/workflows/pages.yml).
 
-GitHub Pages deployment is configured but still needs a one-time action by the repository owner: open **Settings → Pages → Build and deployment**, select **GitHub Actions**, then rerun the **Publish Measure and Mark demo** workflow under the Actions tab. The live URL will be https://shoyox-hub.github.io/WoodCraft-Workshop/ after deployment succeeds.
+**Live prototype:** https://shoyox-hub.github.io/WoodCraft-Workshop/ (GitHub Pages deployment is live and has been opened and manually checked.)
