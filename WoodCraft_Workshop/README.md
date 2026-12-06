@@ -4,7 +4,7 @@ An educational game project for WoodCraft Furniture.
 
 **Developer:** Hashir Ahmed  
 **Project:** Educational Game Development  
-**Current Stage:** Task 3 – Mechanics (mechanics design documentation and test plan published)
+**Current Stage:** Task 3 – Mechanics (Measure and Mark browser prototype implemented; automated tests executed)
 
 ## Project Overview
 
@@ -44,9 +44,25 @@ See [WoodCraft_Learning_Goals.md](Docs/WoodCraft_Learning_Goals.md).
 7. Check that the order, stock IDs, cut-list dimensions, quantities, and example costs match the Task 2 sample data. All furniture data is fictional sample data created for this prototype.
 8. Review the test cases and their execution status.
 
-## How to Run
+## Task 3 – Playable Measure and Mark Prototype
 
-The current Task 3 deliverable is a set of design documents and a written test plan; it is not a playable game build. Read the Task 1 Learning Goals and Task 2 Game Design Document first, then read the Task 3 Mechanics Design Document. Use the Task 3 Mechanics Test Plan to review the defined design checks and the build tests planned for later implementation.
+The first mechanic is implemented as a small browser prototype rather than an Unreal build, as allowed by the Task 3 mentor feedback.
+
+- [Open the prototype source](Prototype/MeasureAndMark/index.html).
+- [Measurement rule](Prototype/MeasureAndMark/measurement.js) validates both values before comparing them.
+- [Automated tests](Tests/measurement.test.js) cover a valid cut, a cut that exceeds stock, and empty, non-numeric, zero, and negative values for both inputs.
+- [Recorded test output](Tests/test-results.txt).
+- [Automated test workflow](../../.github/workflows/measure-and-mark.yml).
+- [GitHub Pages deployment workflow](../../.github/workflows/pages.yml).
+
+### How to Run Locally
+
+1. Download or clone the repository.
+2. Open `WoodCraft_Workshop/Prototype/MeasureAndMark/index.html` in a modern web browser. No server or package installation is required.
+3. The example starts with the Task 2 sample values: a 450 mm chair-leg cut and the 2400 mm Pine board from stock record ST-P01. Change either value and select **Check Cut Against Stock** to see the result.
+4. To run automated tests, install Node.js 20 or later, open a terminal in the repository root, and run `npm test`.
+
+The page uses a simple stylized workshop-inspired interface. Its two editable inputs and validation logic remain functional HTML/JavaScript controls; the artwork is not a flattened screenshot.
 
 ## Task 3 Completion Checklist
 
@@ -55,11 +71,11 @@ The current Task 3 deliverable is a set of design documents and a written test p
 | Build on earlier project tasks | Documented | Mechanics follow the six Task 1 learning goals and Task 2 workflow |
 | Define realistic furniture-making mechanics | Documented | Order review, stock selection, safety, measuring, guided cutting, assembly, finishing, and inspection |
 | Use realistic sample data | Included as fictional prototype data | Reuses WC-001, Pine stock records ST-P01/ST-P02, and the Task 2 chair cut list |
-| Handle wrong or empty input | Rules documented | Measurement validation, clear feedback, retries, and stop behaviour for incomplete records |
-| Test plan | Prepared | Design reviews plus main-path and failure-path build tests |
+| Handle wrong or empty input | Implemented | Browser prototype rejects empty, non-numeric, zero, and negative cut/stock values with plain messages |
+| Test plan | Executed for this mechanic | Node.js tests cover pass, fail, and invalid input cases; see Tests/test-results.txt |
 | Performance checks | Design targets documented | Retains the 60 FPS / 16.7 ms target and defines event-driven interaction and profiling checks |
 | Security and data-integrity checks | Design rules documented | Read-only reference data, field validation, safe failure behaviour, and repository secret checks |
-| Published result | Documentation published | Public GitHub repository; no playable Unreal build or live demo yet |
+| Published result | Prototype source published; Pages deployment configured | Browser prototype is in the repository; live URL becomes active after the Pages workflow succeeds |
 
 ## Project Structure
 
@@ -80,7 +96,7 @@ WoodCraft-Workshop/
 
 ## Testing Status
 
-Task 1 and Task 2 documentation deliverables are complete. The Task 3 mechanics document and written test plan are published for review. Task 3 design-review cases can be checked against the documents now. Gameplay, failure-path, runtime performance, and implementation-level security tests have not been executed because no playable Unreal Engine build is included in this documentation deliverable. Those build-verification tests must be run once the relevant mechanics are implemented.
+Task 1 and Task 2 documentation deliverables are complete. The Task 3 Measure and Mark browser mechanic has been implemented and its automated tests were run locally with Node.js v22.16.0. The recorded output reports 11 tests passed and 0 failed. The automated GitHub Actions workflow also runs the test suite on relevant pushes and pull requests. Runtime performance profiling for the full 3D game is not applicable to this small browser mechanic; broader game performance and production security checks remain for later implementation.
 
 ## Assumptions and Limitations
 
@@ -88,6 +104,6 @@ The original project brief does not specify the target age group, exact curricul
 
 ## Next Stage
 
-Use the Task 3 mechanics as the basis for implementation. Keep the sample dimensions, stock, costs, and mechanics clearly labelled as illustrative. Implement the guided interactions in Unreal Engine and execute the build-verification tests before claiming runtime results.
+The Measure and Mark browser prototype is the first implemented mechanic. Keep the sample dimensions and stock clearly labelled as fictional illustrative data. Future mechanics can be added to the browser prototype or moved into the planned Unreal Engine game after this small Task 3 deliverable is reviewed.
 
 **Developer:** Hashir Ahmed
