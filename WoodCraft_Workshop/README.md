@@ -55,7 +55,7 @@ The first mechanic is implemented as a small browser prototype rather than an Un
 - [Automated test workflow](../../.github/workflows/measure-and-mark.yml).
 - [GitHub Pages deployment workflow](../../.github/workflows/pages.yml).
 
-**One-time live-demo setup:** The repository owner must open **Settings → Pages → Build and deployment**, select **GitHub Actions**, then rerun the **Publish Measure and Mark demo** workflow in the Actions tab. The live URL will be https://shoyox-hub.github.io/WoodCraft-Workshop/ after deployment succeeds.
+**Live prototype:** https://shoyox-hub.github.io/WoodCraft-Workshop/ (GitHub Pages deployment is live and has been opened and manually checked.)
 
 ### How to Run Locally
 
@@ -77,7 +77,7 @@ The page uses a simple stylized workshop-inspired interface. Its two editable in
 | Test plan | Executed for this mechanic | Node.js tests cover pass, fail, and invalid input cases; see Tests/test-results.txt |
 | Performance checks | Design targets documented | Retains the 60 FPS / 16.7 ms target and defines event-driven interaction and profiling checks |
 | Security and data-integrity checks | Design rules documented | Read-only reference data, field validation, safe failure behaviour, and repository secret checks |
-| Published result | Prototype source published; Pages deployment configured | Browser prototype is in the repository; live URL pending one-time repository Pages enablement by the repository owner |
+| Published result | Live and manually checked | GitHub Pages: https://shoyox-hub.github.io/WoodCraft-Workshop/ |
 
 ## Project Structure
 
