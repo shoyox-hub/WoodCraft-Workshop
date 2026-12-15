@@ -41,6 +41,9 @@
     const board = records.find((item) => item.id === boardId);
     const panel = records.find((item) => item.id === panelId);
     if (!board || !panel) return { valid: false, message: "Select both the required Pine board and Pine panel stock records." };
+    if (board.id !== "ST-P01" || panel.id !== "ST-P02") {
+      return { valid: false, message: "Choose ST-P01 for the Pine board and ST-P02 for the Pine panel." };
+    }
     if (board.wood !== "Pine" || panel.wood !== "Pine") {
       return { valid: false, message: "WC-001 specifies Pine. Choose Pine stock for both the board and panel." };
     }
