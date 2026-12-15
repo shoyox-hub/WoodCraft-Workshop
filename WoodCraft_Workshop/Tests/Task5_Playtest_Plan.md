@@ -2,7 +2,7 @@
 
 **Project:** WoodCraft Workshop  
 **Task:** 5 – Playtest  
-**Status:** Preparation only; no participant sessions or results have been recorded yet.
+**Status:** Initial friend feedback has been received and documented; a developer walkthrough of Level 5 has also been recorded. Two fresh, unexposed Level 5 retests remain pending.
 
 ## 1. Purpose
 
@@ -154,10 +154,10 @@ Report first-time participants separately from participants who had seen or used
 
 ## 9. Results location and current status
 
-Record completed participant profiles, session notes, findings, and proposed changes in [Task5_Playtest_Results.md](Task5_Playtest_Results.md). Keep names and contact details out of the public repository; use participant codes only. The results file is a blank template until genuine sessions have taken place.
+Record completed participant profiles, session notes, findings, and proposed changes in [Task5_Playtest_Results.md](Task5_Playtest_Results.md). Keep names and contact details out of the public repository; use participant codes only. The results file contains initial group-level feedback and a developer walkthrough. Add the two fresh Level 5 retest sessions there when completed.
 
 
-**No playtest sessions have been conducted or results collected at the time this plan was written.** Tester identities, backgrounds, prior exposure, session dates, observed actions, and outcomes must be filled in after real sessions. Do not mark any participant task as passed based on a developer walkthrough or automated test.
+Initial friend feedback has been collected, but the exact participant count, individual profiles, prior exposure, session dates, and task-by-task observations still need confirmation. Do not mark any participant task as passed based on a developer walkthrough or automated test. The two fresh Level 5 retests must be recorded separately once they happen.
 
 The existing automated prototype suite remains available from the repository root:
 
