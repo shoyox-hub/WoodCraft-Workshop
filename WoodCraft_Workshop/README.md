@@ -37,7 +37,7 @@ The playtest plan defines the intended player feeling for each level, first-time
 
 [Task 5 Playtest Plan](Tests/Task5_Playtest_Plan.md) · [Task 5 Playtest Results](Tests/Task5_Playtest_Results.md)
 
-**Status:** Initial friend feedback and a developer walkthrough are recorded in [Task5_Playtest_Results.md](Tests/Task5_Playtest_Results.md). Individual participant details and the exact session count still need confirmation. Two fresh Level 5 retests remain to be conducted and documented.
+**Status:** Initial friend feedback, a follow-up with the returning testers across all six redesigned levels, and a Level 5 retest with two new testers are recorded in [Task5_Playtest_Results.md](Tests/Task5_Playtest_Results.md). Some participant background details and individual observations still need to be completed.
 
 ## Live prototype
 
@@ -70,7 +70,7 @@ No package installation or server is required for the static browser prototypes.
 7. Compare the observations with the intended player feeling and criteria written for each level. Label previously exposed participants and interpret their results separately.
 8. Add actual session dates, participant codes, device/browser details, observations, and findings to [Task5_Playtest_Results.md](Tests/Task5_Playtest_Results.md). Do not report sessions or results that did not happen.
 
-The written plan covers the human playtest. The `npm test` command separately checks automated Task 3 and Task 4 prototype behaviour; it does not replace participant testing.
+The written plan covers the human playtest. The `npm test` command separately checks automated Task 3 and Task 4 prototype behaviour; it does not replace participant testing. The six-level usability pass was kept to small clarity changes because the initial feedback identified confusion beyond Level 5: testers also struggled with the information and choices in Levels 3 and 6, alongside broader concerns about text, focus, and visual guidance. No new gameplay systems were added.
 
 ## Level sequence
 
@@ -152,4 +152,4 @@ WoodCraft-Workshop/
 
 The original project brief does not provide official company stock records, product specifications, target hardware, or operational workshop procedures. The order, stock, dimensions, and prices in this prototype are fictional sample values from the existing project design. The browser prototype demonstrates progression and validation; it is not the finished Unreal Engine 3D game and does not provide real-world machinery training.
 
-**Next step:** Conduct and document two fresh, unexposed Level 5 retests, then update the findings from their observed behaviour.
+**Next step:** Complete the missing participant background details and individual Level 5 observations where available, then submit Task 5 through the internship portal.
