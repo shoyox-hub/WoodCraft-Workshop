@@ -31,8 +31,10 @@
   function showLevel(index) {
     if (index > state.unlocked || index < 0 || index > 5) return;
     state.level = index;
+    document.body.classList.toggle("assembly-mode", index === 4);
     $("level-number").textContent = "LEVEL 0" + (index + 1);
     $("level-goal").textContent = levelMeta[index][1];
+    $("level-description").textContent = index === 4 ? "Add the chair parts in order." : levelMeta[index][2];
     $("level-title").textContent = levelMeta[index][0];
     $("level-description").textContent = levelMeta[index][2];
     $("complete-level").hidden = state.completed.includes(index);
@@ -66,8 +68,8 @@
           <p class="assembly-step">ASSEMBLY STEP ${currentStep} OF ${api.ASSEMBLY_ORDER.length}</p>
           <h3>${currentStep === 1 ? "Start with the chair legs" : "Next, add the " + esc(nextComponent.name.toLowerCase())}</h3>
           <p>${currentStep === 1
-            ? "Add the four legs together as one component group. You do not need to select four separate pieces."
-            : "Choose this component group to add it to the chair."}</p>
+            ? "Add all four legs together."
+            : "Add this group to the chair."}</p>
           <div class="assembly-count">${state.assembled.length} of ${api.ASSEMBLY_ORDER.length} component groups added</div>
           <button class="assembly-action" data-assembly="${nextId}" type="button">Add ${nextComponent.quantity} ${esc(nextComponent.name.toLowerCase())}</button>
         </section>
