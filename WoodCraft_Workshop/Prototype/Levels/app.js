@@ -37,7 +37,6 @@
     $("level-goal").textContent = levelMeta[index][1];
     $("level-description").textContent = index === 4 ? "Add the chair parts in order." : levelMeta[index][2];
     $("level-title").textContent = levelMeta[index][0];
-    $("level-description").textContent = levelMeta[index][2];
     $("complete-level").hidden = state.completed.includes(index) || (index === 4 && state.assembled.length !== api.ASSEMBLY_ORDER.length);
     $("next-level").hidden = !state.completed.includes(index) || index === 5;
     renderContent();
@@ -48,42 +47,14 @@
   function renderContent() {
     const panel = $("level-content");
     if (state.level === 0) {
-      panel.innerHTML = `
-        <div class="order-summary"><div><small>ORDER ID</small><strong>WC-001</strong></div><div><small>PRODUCT</small><strong>Wooden chair</strong></div><div><small>QUANTITY</small><strong>1 chair</strong></div><div><small>MATERIAL</small><strong>Pine</strong></div></div>
-        <h3>Sample stock records</h3><div class="stock-table"><div class="stock-row stock-head"><span>Stock ID</span><span>Description</span><span>Available</span></div>${api.STOCK.map(s => `<div class="stock-row"><b>${esc(s.id)}</b><span>${esc(s.description)}</span><span>${s.quantity} unit(s)</span></div>`).join("")}</div>
-        <div class="field-row"><label>Choose Pine board<select id="board-stock"><option value="">Select board stock</option><option value="ST-P01">ST-P01 · Pine board · 4 boards</option></select></label><label>Choose Pine panel<select id="panel-stock"><option value="">Select panel stock</option><option value="ST-P02">ST-P02 · Pine panel · 1 panel</option></select></label></div>
-        <p class="hint">The chair cut list uses Pine. The board and panel are separate stock records for the different component types.</p>`;
-    } else if (state.level === 1) {
-      panel.innerHTML = `<div class="safety-note"><strong>Simulated workshop safety briefing</strong><p>This is an educational checklist, not a real-world safety certification. Actual workshop procedures must be set by a qualified supervisor.</p></div><div class="check-list">${api.SAFETY_ITEMS.map(item => `<label><input type="checkbox" name="safety" value="${esc(item)}"><span><b>${esc(item[0].toUpperCase()+item.slice(1))}</b><small>Confirm this item before the simulated activity.</small></span></label>`).join("")}</div>`;
-    } else if (state.level === 2) {
-      panel.innerHTML = `<div class="cutlist"><h3>WC-001 component cut list</h3><div class="cut-row cut-head"><span>Component</span><span>Length</span><span>Width</span><span>Thick.</span><span>Qty</span></div>${api.COMPONENTS.map(c=>`<div class="cut-row"><b>${esc(c.name)}</b><span>${c.length}</span><span>${c.width}</span><span>${c.thickness}</span><span>${c.quantity}</span></div>`).join("")}</div>
-        <div class="field-row"><label>Component<select id="measure-component">${api.COMPONENTS.map(c=>`<option value="${c.id}">${esc(c.name)} (${c.quantity} required)</option>`).join("")}</select></label><label>Length (mm)<input id="measure-length" inputmode="decimal" placeholder="e.g. 450"></label><label>Width (mm)<input id="measure-width" inputmode="decimal" placeholder="e.g. 45"></label><label>Thickness (mm)<input id="measure-thickness" inputmode="decimal" placeholder="e.g. 45"></label></div>
-        <button class="small-button" id="check-measurement" type="button">Check measurements</button><p class="hint" id="measured-status">${state.measured.length} of 4 component groups measured.</p>`;
-    } else if (state.level === 3) {
-      panel.innerHTML = `<p class="hint">Only groups with accepted measurements can be prepared. The cutting action is a visual confirmation only; it does not simulate operating a saw.</p><div class="component-grid">${api.COMPONENTS.map(c=>`<button class="component-choice ${state.cut.includes(c.id)?"selected":""}" data-cut="${c.id}" type="button" ${state.cut.includes(c.id)?"disabled":""}><b>${esc(c.name)}</b><span>${c.length} × ${c.width} × ${c.thickness} mm · Qty ${c.quantity}</span><small>${state.cut.includes(c.id)?"Prepared":state.measured.includes(c.id)?"Ready to prepare":"Measurement required"}</small></button>`).join("")}</div><p class="hint">${state.cut.length} of 4 component groups prepared.</p>`;
-    } else if (state.level === 4) {
-      const nextId = api.ASSEMBLY_ORDER[state.assembled.length];
-      const nextComponent = api.COMPONENTS.find((item) => item.id === nextId);
-      const currentStep = state.assembled.length + 1;
-      panel.innerHTML = nextComponent ? `
-        <section class="assembly-focus" aria-live="polite">
-          <p class="assembly-step">ASSEMBLY STEP ${currentStep} OF ${api.ASSEMBLY_ORDER.length}</p>
-          <h3>${currentStep === 1 ? "Start with the chair legs" : "Next, add the " + esc(nextComponent.name.toLowerCase())}</h3>
-          <p>${currentStep === 1
-            ? "Add all four legs together."
-            : "Add this group to the chair."}</p>
-          <div class="assembly-count">${state.assembled.length} of ${api.ASSEMBLY_ORDER.length} component groups added</div>
-          <button class="assembly-action" data-assembly="${nextId}" type="button">Add ${nextComponent.quantity} ${esc(nextComponent.name.toLowerCase())}</button>
-        </section>
-        <details class="assembly-details">
-          <summary>View the full assembly order</summary>
-          <div class="sequence">${api.ASSEMBLY_ORDER.map((id,i)=>`<div class="sequence-row ${state.assembled.includes(id)?"done":""}"><span>${i+1}</span><b>${esc(componentLabel(id))}</b><small>${state.assembled.includes(id)?"Added":i===state.assembled.length?"Current step":"Up next"}</small></div>`).join("")}</div>
-        </details>` : `<p class="hint">All four component groups have been added.</p>`;
-    } else {
-      panel.innerHTML = `<div class="safety-note"><strong>Surface preparation</strong><p>In the full game, this stage would use a guided visual coverage activity. For this level prototype, confirm that the simulated sanding stage is complete before choosing a sample finish.</p></div><label class="single-check"><input id="sanding-done" type="checkbox"> Simulated sanding coverage is complete</label><div class="field-row"><label>Sample finish<select id="finish-type"><option value="">Choose a finish</option><option>Water-based clear coat</option><option>Natural oil finish</option></select></label></div><h3>Final inspection checklist</h3><div class="check-list compact">${[["components","All required component groups are present"],["assembly","Assembly sequence is complete"],["surface","Surface preparation is complete"],["finish","Selected finish is recorded"]].map(([id,label])=>`<label><input type="checkbox" name="inspection" value="${id}"><span><b>${label}</b></span></label>`).join("")}</div>`;
+      panel.innerHTML = `<div class="task-prompt"><span class="task-symbol">✨</span><div><b>Finish your chair</b><small>Complete each step, then check the finished chair.</small></div></div>
+        <section class="finish-step"><h3>1. Smooth the surface</h3><label class="single-check"><input id="sanding-done" type="checkbox"> <b>✓ Sanding is complete</b></label></section>
+        <section class="finish-step"><h3>2. Choose a finish</h3><div class="finish-options"><label class="finish-option"><input type="radio" name="finish-choice" value="Water-based clear coat"><span class="finish-swatch clear-swatch">✧</span><b>Clear coat</b><small>Water-based</small></label><label class="finish-option"><input type="radio" name="finish-choice" value="Natural oil finish"><span class="finish-swatch oil-swatch">◉</span><b>Natural oil</b><small>Warm wood tone</small></label></div><select id="finish-type" class="visually-hidden" aria-label="Selected sample finish"><option value="">Choose a finish</option><option>Water-based clear coat</option><option>Natural oil finish</option></select></section>
+        <section class="finish-step"><h3>3. Final check</h3><div class="check-list compact">${[["components","All parts are present"],["assembly","Parts are assembled in order"],["surface","Surface is prepared"],["finish","Finish is selected"]].map(([id,label])=>`<label><input type="checkbox" name="inspection" value="${id}"><span><b>${label}</b></span></label>`).join("")}</div></section>`;
     }
     panel.querySelectorAll("[data-cut]").forEach(button=>button.addEventListener("click",()=>prepareCut(button.dataset.cut)));
     panel.querySelectorAll("[data-assembly]").forEach(button=>button.addEventListener("click",()=>placeComponent(button.dataset.assembly)));
+    panel.querySelectorAll('input[name="finish-choice"]').forEach(input => input.addEventListener("change", () => { $("finish-type").value = input.value; }));
     const check = $("check-measurement");
     if (check) check.addEventListener("click", checkMeasurement);
   }
