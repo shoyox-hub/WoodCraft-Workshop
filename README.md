@@ -24,9 +24,9 @@ The prototype hub links to:
 
 The [Task 5 Playtest Plan](WoodCraft_Workshop/Tests/Task5_Playtest_Plan.md) defines the intended player feeling and observable behaviour for each of the six levels. It includes participant background and prior-exposure records, six main-path tasks, failure-path checks, and an observation template.
 
-**How to run a session:** Open the live prototype above, or follow the local instructions in [WoodCraft_Workshop/README.md](WoodCraft_Workshop/README.md). Record each participant's background and whether they had seen, used, or helped build the prototype before giving the task prompts. Do not coach participants during tasks. Record what they do separately from what they say.
+**How to run a session:** Open the live prototype above, or follow the local instructions in [WoodCraft_Workshop/README.md](WoodCraft_Workshop/README.md). Record each participant's background and whether they had seen, used, or helped build the prototype before giving the task prompts. Treat first-time/unexposed participants as the primary evidence for first-time usability; report participants who have seen, used, or helped build it separately and give their speed/confidence less weight. Do not coach participants during tasks. Record what they do separately from what they say.
 
-**How to check the results:** Use the participant profile and observation tables in the playtest plan. Compare observed actions with each level's intended feeling, note whether participants completed tasks unaided, and document exact validation messages and recovery. Prior-exposure participants must be labelled and interpreted separately. No participant results are claimed yet; sessions remain pending until conducted.
+**How to check the results:** Use the participant profile and observation tables in [Task5_Playtest_Results.md](WoodCraft_Workshop/Tests/Task5_Playtest_Results.md). Compare observed actions with each level's intended feeling, note whether participants completed tasks unaided, and document exact validation messages and recovery. Analyse first-time/unexposed participants separately from anyone who has seen, used, or helped build the prototype. No participant results are claimed yet; sessions remain pending until conducted.
 
 ## Automated tests
 
