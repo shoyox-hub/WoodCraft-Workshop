@@ -2,7 +2,7 @@
 
 Educational game project for WoodCraft Furniture.
 
-**Current stage:** Task 5 – Playtest preparation  
+**Current stage:** Task 5 – Playtesting and targeted usability improvements  
 **Prototype:** HTML, CSS and JavaScript, published through GitHub Pages  
 **Full-game direction:** Unreal Engine 5 (proposed)
 
@@ -37,7 +37,7 @@ The playtest plan defines the intended player feeling for each level, first-time
 
 [Task 5 Playtest Plan](Tests/Task5_Playtest_Plan.md) · [Task 5 Playtest Results](Tests/Task5_Playtest_Results.md)
 
-**Status:** Playtest preparation complete; participant sessions and findings are pending. Record genuine session data in [Task5_Playtest_Results.md](Tests/Task5_Playtest_Results.md).
+**Status:** Initial friend feedback and a developer walkthrough are recorded in [Task5_Playtest_Results.md](Tests/Task5_Playtest_Results.md). Individual participant details and the exact session count still need confirmation. Two fresh Level 5 retests remain to be conducted and documented.
 
 ## Live prototype
 
@@ -152,4 +152,4 @@ WoodCraft-Workshop/
 
 The original project brief does not provide official company stock records, product specifications, target hardware, or operational workshop procedures. The order, stock, dimensions, and prices in this prototype are fictional sample values from the existing project design. The browser prototype demonstrates progression and validation; it is not the finished Unreal Engine 3D game and does not provide real-world machinery training.
 
-**Next stage:** Conduct and document genuine Task 5 participant sessions.
+**Next step:** Conduct and document two fresh, unexposed Level 5 retests, then update the findings from their observed behaviour.
