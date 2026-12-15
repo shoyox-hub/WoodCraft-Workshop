@@ -71,6 +71,9 @@
     const result = api.validateMeasurement($("measure-component").value,$("measure-length").value,$("measure-width").value,$("measure-thickness").value);
     if (!result.valid) return feedback(result.message,false);
     const id = $("measure-component").value;
+    const stockLength = id === "seat" ? 1200 : 2400;
+    const stockCheck = measurement.checkCutFitsStock($("measure-length").value, stockLength);
+    if (stockCheck.status !== "PASS") return feedback(stockCheck.message,false);
     if (!state.measured.includes(id)) state.measured.push(id);
     $("measured-status").textContent = state.measured.length + " of 4 component groups measured.";
     feedback(result.message,true);
