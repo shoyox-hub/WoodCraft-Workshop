@@ -2,7 +2,7 @@
 
 Educational game project for WoodCraft Furniture.
 
-**Current stage:** Task 5 – Playtest preparation. The repository contains the earlier learning goals, game design, Measure and Mark mechanic, six-level browser prototype, and a structured playtest plan. Participant sessions have not yet been conducted.
+**Current stage:** Task 5 – Playtesting and targeted usability improvements. Initial friend feedback and a developer walkthrough have been recorded in the results file. Individual participant details and the exact session count still need confirmation; two fresh Level 5 retests are the next validation step.
 
 ## Start here
 
@@ -26,7 +26,7 @@ The [Task 5 Playtest Plan](WoodCraft_Workshop/Tests/Task5_Playtest_Plan.md) defi
 
 **How to run a session:** Open the live prototype above, or follow the local instructions in [WoodCraft_Workshop/README.md](WoodCraft_Workshop/README.md). Record each participant's background and whether they had seen, used, or helped build the prototype before giving the task prompts. Treat first-time/unexposed participants as the primary evidence for first-time usability; report participants who have seen, used, or helped build it separately and give their speed/confidence less weight. Do not coach participants during tasks. Record what they do separately from what they say.
 
-**How to check the results:** Use the participant profile and observation tables in [Task5_Playtest_Results.md](WoodCraft_Workshop/Tests/Task5_Playtest_Results.md). Compare observed actions with each level's intended feeling, note whether participants completed tasks unaided, and document exact validation messages and recovery. Analyse first-time/unexposed participants separately from anyone who has seen, used, or helped build the prototype. No participant results are claimed yet; sessions remain pending until conducted.
+**How to check the results:** Use the participant profile and observation tables in [Task5_Playtest_Results.md](WoodCraft_Workshop/Tests/Task5_Playtest_Results.md). Compare observed actions with each level's intended feeling, note whether participants completed tasks unaided, and document exact validation messages and recovery. Analyse first-time/unexposed participants separately from anyone who has seen, used, or helped build the prototype. Initial group feedback has been recorded; the two fresh Level 5 retests remain pending and must be added after they happen.
 
 ## Automated tests
 
