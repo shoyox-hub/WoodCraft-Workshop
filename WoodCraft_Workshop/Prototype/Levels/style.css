@@ -3,3 +3,32 @@
 /* Task 5 usability fix: focus the Assembly level on one next action. */
 .assembly-focus{margin:20px 0;padding:24px;border:2px solid #d8bd8c;border-radius:16px;background:linear-gradient(145deg,#fff8e9,#f2e5ce);text-align:center}.assembly-step{margin:0;color:#98713b;font-size:11px;font-weight:900;letter-spacing:1.5px}.assembly-focus h3{margin:10px 0 6px;font-size:clamp(22px,3vw,30px)}.assembly-focus>p:not(.assembly-step){max-width:520px;margin:0 auto;color:#70634e;font-size:14px}.assembly-count{margin:18px 0 12px;color:#6e604b;font-size:13px;font-weight:800}.assembly-action{width:min(100%,420px);min-height:58px;padding:14px 20px;border:0;border-radius:13px;background:linear-gradient(#f2c875,#dfa13c);box-shadow:0 4px 0 #b77b2d;color:#49351e;font-size:16px;font-weight:900;cursor:pointer;transition:transform .16s ease,box-shadow .16s ease}.assembly-action:hover{transform:translateY(-2px);box-shadow:0 6px 0 #b77b2d}.assembly-action:active{transform:translateY(2px);box-shadow:0 1px 0 #b77b2d}.assembly-details{margin:14px 0;padding:13px 15px;border:1px solid var(--line);border-radius:11px;background:#fffdf8}.assembly-details summary{color:#72513a;font-size:12px;font-weight:800;cursor:pointer}.assembly-details .sequence{margin-bottom:2px}
 @media(prefers-reduced-motion:reduce){.assembly-action{transition:none}}
+
+
+/* Level 5 focused layout: keep the assembly task visible without page clutter. */
+body.assembly-mode .intro,
+body.assembly-mode .reference,
+body.assembly-mode footer{display:none}
+body.assembly-mode .shell{max-width:900px;padding-top:16px}
+body.assembly-mode .top{margin-bottom:12px}
+body.assembly-mode .progress{padding:12px 16px}
+body.assembly-mode .level-nav{margin:10px 0;gap:5px}
+body.assembly-mode .level-tab{min-height:42px;padding:6px;font-size:9px}
+body.assembly-mode .level-tab b{flex-basis:24px;height:24px}
+body.assembly-mode .level-card{padding:20px 24px}
+body.assembly-mode .level-heading span:last-child{display:none}
+body.assembly-mode .level-card h2{margin:6px 0 2px}
+body.assembly-mode .level-card>p{margin:4px 0 10px}
+body.assembly-mode .assembly-focus{margin:10px 0;padding:18px}
+body.assembly-mode .assembly-focus h3{margin:7px 0 4px}
+body.assembly-mode .assembly-focus>p:not(.assembly-step){font-size:16px}
+body.assembly-mode .assembly-count{margin:10px 0}
+body.assembly-mode .assembly-details{margin:8px 0}
+body.assembly-mode .feedback{margin:10px 0;padding:9px 12px}
+body.assembly-mode .actions{margin-top:8px}
+@media(max-height:850px) and (min-width:700px){
+  body.assembly-mode .shell{padding-top:10px;padding-bottom:8px}
+  body.assembly-mode .level-card{padding:14px 20px}
+  body.assembly-mode .assembly-focus{padding:12px;margin:7px 0}
+  body.assembly-mode .feedback{margin:7px 0}
+}
