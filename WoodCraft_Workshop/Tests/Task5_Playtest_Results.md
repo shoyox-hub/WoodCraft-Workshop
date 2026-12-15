@@ -1,7 +1,7 @@
 # Task 5 – Playtest Results
 
 **Project:** WoodCraft Workshop  
-**Status:** Initial participant feedback received; exact participant count, profiles, and individual session details still need to be confirmed and recorded.  
+**Status:** Initial feedback and a follow-up playtest of all six redesigned levels with the same returning testers have been received. Exact participant count, profiles, and individual session details still need to be confirmed and recorded.  
 **Results file:** Add only observations from sessions that have actually happened.
 
 ## Participant summary
@@ -42,7 +42,18 @@ Friends provided initial playtest feedback. The exact participant count, individ
 5. For finishing, show visual examples of each finish with a short description and a clear selection state.
 6. Make the interface feel more like a guided workshop game rather than a text-heavy webpage.
 
-These are proposed improvements, not changes already implemented. Retest the affected activities after the prototype is updated.
+## Redesign implemented after the first round
+
+The prototype was updated across all six levels:
+
+1. Level 1: clearer order card and visual Pine stock choices.
+2. Level 2: four large safety tiles with icons.
+3. Level 3: clearer component and measurement cards.
+4. Level 4: clearer preparation actions and status feedback.
+5. Level 5: one assembly action at a time, with extra sequence information behind a reveal.
+6. Level 6: separate sanding, visual finish choices, and a shorter inspection step.
+
+The redesign uses shorter task prompts, larger visual action areas, icons, and more focused layouts. The existing mechanics and validation were retained.
 
 
 ## Developer first-time walkthrough – Level 5
@@ -64,6 +75,36 @@ These are proposed improvements, not changes already implemented. Retest the aff
 The main issue noticed in this walkthrough was presentation and information density, not the assembly mechanic. Keep the current focused assembly action, but simplify the Level 5 screen so the objective and next action are immediately visible without unnecessary reading or scrolling. Treat animated tutorials and a broader visual redesign as later improvements; do not expand the scope of this targeted retest.
 
 This self-review does **not** replace the required two fresh, unexposed testers. Their Level 5 sessions must be recorded separately, without coaching or explaining the controls.
+
+
+## Follow-up playtest – redesigned six-level prototype
+
+**Participants:** The same testers who provided the first-round feedback (returning / previously exposed participants).  
+**Exposure category:** C – Previously used.  
+**Coverage:** All six levels, after the visual redesign.  
+**Exact participant count, dates, individual task observations, and participant-specific comments:** Not yet confirmed.
+
+### Reported group feedback
+
+The returning testers reported that:
+
+- The redesigned prototype was much easier to understand.
+- The added icons and visual hints helped them understand the activities.
+- The overall experience felt significantly better.
+- They no longer felt lost or confused and knew what they were supposed to do.
+
+These are group-level comments because the feedback has not been attributed to individual participants.
+
+### Interpretation
+
+This is encouraging comparative feedback from people who had experienced the earlier version. It suggests that the shorter prompts, clearer visual hierarchy, icons, and more obvious next actions improved the perceived clarity of the six-level experience.
+
+Because these participants had already seen or used the prototype, this follow-up does not establish that completely new players can understand it without prior exposure. It also does not replace the supervisor's requirement for two fresh, unexposed testers on Level 5.
+
+### Next action
+
+Recruit two fresh participants who have not seen or used the prototype and did not help build it. Ask each to try Level 5 without coaching. Record their first action, any hesitation or incorrect action, whether they complete it unaided, and their exact comments.
+
 
 ## Session observation log
 
@@ -90,14 +131,14 @@ For each participant, record separately:
 
 ## Summary
 
-- Number of genuine sessions completed: Not yet confirmed
-- Number of category A first-time participants: Not yet established.
-- Number of category B participants: Not yet established.
-- Number of category C participants: Not yet established.
-- Number of category D participants: Not yet established.
-- Most important usability issue: Players struggled to understand what to do, especially chair-leg selection and finish selection.
-- Most unexpected reported behaviour: Testers did not notice the finish-selection option and did not understand the four-chair-leg selection task.
-- Changes made after playtesting: The Assembly screen was previously simplified to focus on one next component-group action. The developer's first-time walkthrough identified remaining presentation issues: text density, scrolling, and a webpage-like feel. A further Level 5 simplification is the next targeted change.
-- Items still requiring retest: Chair-leg selection, finish selection, instructions, readability, and overall screen focus.
+- Number of sessions: Not yet confirmed; the same returning testers completed a follow-up playtest of all six redesigned levels.
+- Category A first-time participants: Not yet established; two fresh Level 5 testers are still required.
+- Category B participants: Not yet established.
+- Category C participants: Returning testers provided the follow-up feedback; exact count not confirmed.
+- Category D participants: Not yet established.
+- First-round usability issues: Too much text, technical wording, small fonts, unclear focus, confusion about chair-leg selection, and missed finish selection.
+- Follow-up result: Returning testers said the redesigned six-level experience was much easier to understand, icons and visual hints helped, and they no longer felt lost or confused about what to do.
+- Changes made after playtesting: All six levels were redesigned with clearer prompts, more visual guidance, and more prominent actions. Automated tests passed and the updated prototype was deployed.
+- Remaining requirement: Two fresh, unexposed testers must still try Level 5 without coaching. Record their observations separately.
 
-**Important:** Initial feedback has been received, but the number of sessions and individual participant profiles, exposure categories, and task-by-task observations still need to be confirmed from your notes or recollection. Do not invent details or attribute group feedback to a specific participant without evidence. Automated tests and developer walkthroughs are not participant playtest results.
+**Important:** The follow-up feedback came from the same returning testers, not fresh participants. The exact number of testers and individual participant profiles, dates, and task-by-task observations still need to be confirmed. Do not invent details or attribute group feedback to a specific participant without evidence. Automated tests and developer walkthroughs are not participant playtest results.
