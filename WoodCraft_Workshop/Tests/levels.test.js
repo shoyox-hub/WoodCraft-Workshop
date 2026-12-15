@@ -75,6 +75,14 @@ test("Level 6 rejects finishing before sanding and a complete inspection", () =>
   assert.equal(incomplete.valid, false);
 });
 
+test("Level 6 rejects an unlisted finish choice", () => {
+  const result = levels.validateFinish(true, "Gloss varnish", {
+    components: true, assembly: true, surface: true, finish: true
+  });
+  assert.equal(result.valid, false);
+  assert.match(result.message, /Select one of the listed sample finishes/);
+});
+
 test("Level 6 accepts a completed finish and final inspection", () => {
   const result = levels.validateFinish(true, "Water-based clear coat", {
     components: true, assembly: true, surface: true, finish: true
