@@ -9,7 +9,7 @@
     ["Workshop safety", "LG-06 · Workshop safety", "Before any simulated tool activity, identify the basic protective equipment and keep the work area clear."],
     ["Measure & mark", "LG-02 · Material measurement", "Read the chair cut list and enter the exact length, width and thickness for each component group."],
     ["Prepare cuts", "LG-03 · Cutting techniques", "Use the completed measurements to prepare each component group in a guided, non-operational cutting activity."],
-    ["Assembly", "LG-04 · Furniture assembly", "Place the prepared chair component groups in the planned assembly sequence."],
+    ["Assembly", "LG-04 · Furniture assembly", "Add the chair parts in order. Start by adding all four legs together."],
     ["Finish & inspect", "LG-05 · Surface finishing", "Complete the simulated surface-preparation step, choose a sample finish and inspect the chair."]
   ];
   const componentLabel = (id) => api.COMPONENTS.find((item) => item.id === id)?.name || id;
