@@ -15,6 +15,7 @@
   const componentLabel = (id) => api.COMPONENTS.find((item) => item.id === id)?.name || id;
   const esc = (value) => String(value).replace(/[&<>"']/g, (char) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[char]));
   function feedback(message, good) {
+    $("feedback").hidden = false;
     $("feedback").textContent = message;
     $("feedback").className = "feedback " + (good ? "good" : "notice");
   }
@@ -37,11 +38,12 @@
     $("level-description").textContent = index === 4 ? "Add the chair parts in order." : levelMeta[index][2];
     $("level-title").textContent = levelMeta[index][0];
     $("level-description").textContent = levelMeta[index][2];
-    $("complete-level").hidden = state.completed.includes(index);
+    $("complete-level").hidden = state.completed.includes(index) || (index === 4 && state.assembled.length !== api.ASSEMBLY_ORDER.length);
     $("next-level").hidden = !state.completed.includes(index) || index === 5;
     renderContent();
     updateProgress();
     feedback(state.completed.includes(index) ? "Level complete. You can review it or continue." : "Complete the activity below, then submit this level.", state.completed.includes(index));
+    if (index === 4 && !state.completed.includes(index)) $("feedback").hidden = true;
   }
   function renderContent() {
     const panel = $("level-content");
@@ -109,6 +111,7 @@
     if (!result.valid) return feedback(result.message,false);
     state.assembled.push(id);
     renderContent();
+    $("complete-level").hidden = state.assembled.length !== api.ASSEMBLY_ORDER.length;
     feedback(result.message,true);
   }
   function canComplete() {
