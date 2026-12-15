@@ -2,7 +2,7 @@
 
 Educational game project for WoodCraft Furniture.
 
-**Current stage:** Task 4 – Levels. The repository contains the earlier learning goals, game design, Measure and Mark mechanic, and a six-level browser learning prototype.
+**Current stage:** Task 5 – Playtest preparation. The repository contains the earlier learning goals, game design, Measure and Mark mechanic, six-level browser prototype, and a structured playtest plan. Participant sessions have not yet been conducted.
 
 ## Start here
 
@@ -18,19 +18,25 @@ The prototype hub links to:
 2. [Task 2 – Game Design Document](WoodCraft_Workshop/Docs/WoodCraft_Game_Design.md)
 3. [Task 3 – Mechanics Design](WoodCraft_Workshop/Docs/WoodCraft_Mechanics_Design.md)
 4. [Task 4 – Levels Design](WoodCraft_Workshop/Docs/WoodCraft_Levels_Design.md)
+5. [Task 5 – Playtest Plan](WoodCraft_Workshop/Tests/Task5_Playtest_Plan.md)
 
-## Tests
+## Playtest
 
-- [Task 4 Levels Test Plan](WoodCraft_Workshop/Tests/Task4_Levels_Test_Plan.md)
-- [Level progression automated tests](WoodCraft_Workshop/Tests/levels.test.js)
-- [Task 3 measurement tests](WoodCraft_Workshop/Tests/measurement.test.js)
-- [GitHub Actions test workflow](.github/workflows/measure-and-mark.yml)
+The [Task 5 Playtest Plan](WoodCraft_Workshop/Tests/Task5_Playtest_Plan.md) defines the intended player feeling and observable behaviour for each of the six levels. It includes participant background and prior-exposure records, six main-path tasks, failure-path checks, and an observation template.
 
-Run all automated tests from the repository root with Node.js 20 or later:
+**How to run a session:** Open the live prototype above, or follow the local instructions in [WoodCraft_Workshop/README.md](WoodCraft_Workshop/README.md). Record each participant's background and whether they had seen, used, or helped build the prototype before giving the task prompts. Do not coach participants during tasks. Record what they do separately from what they say.
+
+**How to check the results:** Use the participant profile and observation tables in the playtest plan. Compare observed actions with each level's intended feeling, note whether participants completed tasks unaided, and document exact validation messages and recovery. Prior-exposure participants must be labelled and interpreted separately. No participant results are claimed yet; sessions remain pending until conducted.
+
+## Automated tests
+
+The existing automated tests check the prototype itself. Run all tests from the repository root with Node.js 20 or later:
 
 ```bash
 npm test
 ```
+
+This runs both the Task 3 measurement tests and Task 4 level progression tests. The written Task 5 plan covers human playtest tasks and failure paths; automated tests do not substitute for participant sessions.
 
 ## Sample data and scope
 
@@ -42,4 +48,4 @@ The current playable deliverables are static HTML, CSS, and JavaScript hosted wi
 
 ## Repository
 
-See [WoodCraft_Workshop/README.md](WoodCraft_Workshop/README.md) for the detailed project guide, deliverables, local run instructions, test status, and project structure.
+See [WoodCraft_Workshop/README.md](WoodCraft_Workshop/README.md) for the detailed project guide, deliverables, local run instructions, automated test command, and project structure.
