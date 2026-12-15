@@ -1,7 +1,7 @@
 # Task 5 – Playtest Results
 
 **Project:** WoodCraft Workshop  
-**Status:** Initial feedback, a follow-up playtest of all six redesigned levels with returning testers, and a Level 5 retest with two new testers have been reported. Both new testers said they had not previously seen or used the prototype; whether either helped build it remains unconfirmed. Individual session details still need confirmation.  
+**Status:** Three friends tested the original prototype before the redesign. The same three friends later reviewed all six redesigned levels. Two different friends joined after the redesign for a fresh Level 5 retest. The developer also participated in a self-review, recorded separately and not counted as a tester. All five friends were video game players; none had woodworking experience. The friends' group background was reported as three university students and two people with CS degrees. Individual profiles and session details remain unconfirmed.  
 **Results file:** Add only observations from sessions that have actually happened.
 
 ## Participant summary
@@ -10,7 +10,8 @@ Use participant codes only. Do not publish names, contact details, or other iden
 
 | Participant code | Background / role | Furniture-making experience | Game/computer experience | Exposure category (A/B/C/D) | Seen before? | Used before? | Helped build? | Date | Device / browser |
 |---|---|---|---|---|---|---|---|---|---|
-| Add code after confirming participant count | Background and experience not yet recorded | Not yet recorded | Not yet recorded | Not yet established | Not yet established | Not yet established | Not yet established | Not yet recorded | Not yet recorded |
+| P01–P03 | Three friends; all were video game players. Group background: university students / CS graduates (individual mapping not recorded). | None reported | Video game players | Initial session: first-time; later follow-up: previously used (C). Whether feedback contribution qualifies as design assistance needs confirmation. | No, before initial session | No, before initial session | They provided reviews/opinions; extent of design/build contribution not yet confirmed | Not yet recorded | Not yet recorded |
+| P04–P05 | Two different friends; both were video game players. Group background: university students / CS graduates (individual mapping not recorded). | None reported | Video game players | New to the prototype at the Level 5 retest; formal category depends on whether they helped design/build it. | No | No | Not yet confirmed | Not yet recorded | Not yet recorded |
 
 Exposure categories:
 - **A – First-time / unexposed:** has not seen or used the prototype and did not help build it.
@@ -22,7 +23,7 @@ Analyse category A as the primary evidence for first-time usability. Report B, C
 
 ## First-round group observations
 
-Friends provided initial playtest feedback. The exact participant count, individual attribution, participant backgrounds, and prior exposure have not yet been confirmed. The following points are therefore documented as group-level feedback, not assigned to particular participants.
+Three friends tested the original prototype before the redesign. They were video game players and had no woodworking experience. They had not seen or used the prototype before that first session. They also contributed reviews and opinions during development; the extent and timing of that contribution should be clarified before assigning a formal exposure category. The following points are documented as group-level feedback, not assigned to particular participants.
 
 | Finding ID | Area | Reported observation | Initial interpretation | Priority |
 |---|---|---|---|---|
@@ -79,10 +80,10 @@ The two new Level 5 testers have since completed the separate retest documented 
 
 ## Follow-up playtest – redesigned six-level prototype
 
-**Participants:** The same testers who provided the first-round feedback (returning / previously exposed participants).  
-**Exposure category:** C – Previously used.  
+**Participants:** The same three friends who tested the original prototype (returning / previously exposed participants).  
+**Exposure category:** C – Previously used, because they had played the original version.  
 **Coverage:** All six levels, after the visual redesign.  
-**Exact participant count, dates, individual task observations, and participant-specific comments:** Not yet confirmed.
+**Dates, individual task observations, and participant-specific comments:** Not yet confirmed.
 
 ### Reported group feedback
 
@@ -99,7 +100,7 @@ These are group-level comments because the feedback has not been attributed to i
 
 This is encouraging comparative feedback from people who had experienced the earlier version. It suggests that the shorter prompts, clearer visual hierarchy, icons, and more obvious next actions improved the perceived clarity of the six-level experience.
 
-Because these participants had already seen or used the prototype, this follow-up does not establish that completely new players can understand it without prior exposure. It also does not replace the supervisor's requirement for two fresh, unexposed testers on Level 5.
+Because these three participants had already played the prototype, this follow-up does not establish that completely new players can understand it without prior exposure. The two different friends who joined after the redesign completed the separate fresh Level 5 retest below.
 
 ### Next action
 
@@ -131,22 +132,24 @@ For each participant, record separately:
 
 ## Summary
 
-- Number of sessions: Not yet confirmed; the same returning testers completed a follow-up playtest of all six redesigned levels.
-- Level 5 retest participants: Two new testers who confirmed they had not previously seen or used the prototype. Whether either helped build the prototype has not yet been confirmed, so the formal A exposure classification remains provisional.
+- People involved: Five friends plus the developer (six people total). The developer's self-review is not counted as a participant session.
+- Initial playtest: Three friends tested the original prototype before the redesign.
+- Redesigned six-level follow-up: The same three friends reviewed all six redesigned levels.
+- Fresh Level 5 retest: Two different friends joined after the redesign. Both said they had not previously seen or used the prototype. Whether either helped design/build it has not yet been confirmed, so formal A classification remains provisional.
 - Category B participants: Not yet established.
-- Category C participants: Returning testers provided the follow-up feedback; exact count not confirmed.
+- Category C participants: The three original testers returned to review all six redesigned levels. The two new Level 5 testers are not classified until their design/build contribution is confirmed.
 - Category D participants: Not yet established.
 - First-round usability issues: Too much text, technical wording, small fonts, unclear focus, confusion about chair-leg selection, and missed finish selection.
 - Follow-up result: Returning testers said the redesigned six-level experience was much easier to understand, icons and visual hints helped, and they no longer felt lost or confused about what to do.
 - Changes made after playtesting: All six levels were redesigned with clearer prompts, more visual guidance, and more prominent actions. Automated tests passed and the updated prototype was deployed.
 - Remaining documentation: Add the two Level 5 testers' backgrounds, furniture-making experience, game/computer experience, dates, and individual observations if available. Their prior exposure is recorded as not seen and not used; confirm that neither helped build the prototype before assigning formal Category A.
 
-**Important:** The six-level follow-up feedback came from the same returning testers, not the two new Level 5 testers. The two new testers reported that they had not seen or used the prototype; whether they helped build it has not yet been confirmed. Their backgrounds and individual task observations were not supplied. Do not invent details or attribute group feedback to a specific participant without evidence. Automated tests and developer walkthroughs are not participant playtest results.
+**Important:** Five friends participated across two stages, plus the developer (six people total). Three friends tested the original prototype and later reviewed all six redesigned levels. Two different friends joined only after the redesign for the fresh Level 5 retest. All five friends were gamers and had no woodworking experience; the group included three university students and two people with CS degrees, but individual backgrounds were not mapped. The developer's self-review is separate and is not a participant session. Do not invent individual details or attribute group feedback to a specific participant without evidence. Automated tests and developer walkthroughs are not participant playtest results.
 
 
 ## Targeted retest – redesigned Level 5
 
-**Participants:** Two testers.  
+**Participants:** Two different friends (P04 and P05), who joined after the six-level redesign; they were not part of the original three-person playtest group.  
 **Level:** Level 5 – Assembly.  
 **Prior exposure:** Both testers were confirmed as new and reported that they had not previously seen or used the prototype. Whether either helped build the prototype remains unconfirmed, so formal Category A classification is provisional.
 
