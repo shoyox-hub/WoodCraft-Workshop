@@ -2,7 +2,7 @@
 
 Educational game project for WoodCraft Furniture.
 
-**Current stage:** Task 4 – Levels  
+**Current stage:** Task 5 – Playtest preparation  
 **Prototype:** HTML, CSS and JavaScript, published through GitHub Pages  
 **Full-game direction:** Unreal Engine 5 (proposed)
 
@@ -32,6 +32,13 @@ The six-level browser prototype turns the earlier workflow and mechanics into a 
 
 [Levels Design Document](Docs/WoodCraft_Levels_Design.md) · [Task 4 Test Plan](Tests/Task4_Levels_Test_Plan.md) · [Automated level tests](Tests/levels.test.js)
 
+### Task 5 – Playtest
+The playtest plan defines the intended player feeling for each level, first-time participant tasks, failure-path checks, and a structured observation record. It requires recording each participant's background and whether they had previously seen, used, or helped build the prototype.
+
+[Task 5 Playtest Plan](Tests/Task5_Playtest_Plan.md)
+
+**Status:** Preparation only. No participant sessions or findings are claimed yet.
+
 ## Live prototype
 
 **Open the prototype hub:** https://shoyox-hub.github.io/WoodCraft-Workshop/
@@ -51,6 +58,19 @@ npm test
 ```
 
 No package installation or server is required for the static browser prototypes.
+
+## How to run and check a playtest
+
+1. Read [Task5_Playtest_Plan.md](Tests/Task5_Playtest_Plan.md) before inviting participants.
+2. Open the live prototype or run it locally using the steps above.
+3. Before the session, record the participant's background, furniture-making experience, game/computer experience, and whether they have seen, used, or helped build the prototype.
+4. Give the participant the main-path prompts in the playtest plan. Do not demonstrate the levels or coach them through the tasks.
+5. Record observable actions, pauses, mistakes, backtracking, exact feedback messages, help requests, and whether each task was completed unaided. Keep participant comments separate from observed behaviour.
+6. Run at least one failure-path check, such as leaving a required field empty or entering an invalid measurement. Record the exact response and whether the participant can recover.
+7. Compare the observations with the intended player feeling and criteria written for each level. Label previously exposed participants and interpret their results separately.
+8. Add actual session dates, participant codes, device/browser details, observations, and findings to the playtest record. Do not report sessions or results that did not happen.
+
+The written plan covers the human playtest. The `npm test` command separately checks automated Task 3 and Task 4 prototype behaviour; it does not replace participant testing.
 
 ## Level sequence
 
@@ -87,7 +107,7 @@ These values are illustrative learning data, not official WoodCraft Furniture sp
 
 The root `npm test` command runs both the Task 3 measurement tests and Task 4 level progression tests. GitHub Actions runs the suite on relevant pushes and pull requests.
 
-The Task 4 test plan also defines manual browser checks, responsive layout checks, performance checks, and security/data-integrity checks. Browser tests should be recorded after they are actually performed. The full Unreal 3D target remains 60 FPS at 1920 × 1080 (approximately 16.7 ms per frame); Unreal profiling is pending because this deliverable is a browser prototype.
+The Task 4 test plan defines manual browser checks, responsive layout checks, performance checks, and security/data-integrity checks. The Task 5 playtest plan defines human participant tasks and a failure path. Browser and participant tests should be marked complete only after they are actually performed. The full Unreal 3D target remains 60 FPS at 1920 × 1080 (approximately 16.7 ms per frame); Unreal profiling is pending because this deliverable is a browser prototype.
 
 ## Performance and security notes
 
@@ -123,6 +143,7 @@ WoodCraft-Workshop/
         ├── Task2_Design_Test_Plan.md
         ├── Task3_Mechanics_Test_Plan.md
         ├── Task4_Levels_Test_Plan.md
+        ├── Task5_Playtest_Plan.md
         ├── measurement.test.js
         └── levels.test.js
 ```
@@ -131,4 +152,4 @@ WoodCraft-Workshop/
 
 The original project brief does not provide official company stock records, product specifications, target hardware, or operational workshop procedures. The order, stock, dimensions, and prices in this prototype are fictional sample values from the existing project design. The browser prototype demonstrates progression and validation; it is not the finished Unreal Engine 3D game and does not provide real-world machinery training.
 
-**Next stage:** Task 5 – Playtest.
+**Next stage:** Conduct and document genuine Task 5 participant sessions.
