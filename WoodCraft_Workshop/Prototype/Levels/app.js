@@ -58,7 +58,23 @@
     } else if (state.level === 3) {
       panel.innerHTML = `<p class="hint">Only groups with accepted measurements can be prepared. The cutting action is a visual confirmation only; it does not simulate operating a saw.</p><div class="component-grid">${api.COMPONENTS.map(c=>`<button class="component-choice ${state.cut.includes(c.id)?"selected":""}" data-cut="${c.id}" type="button" ${state.cut.includes(c.id)?"disabled":""}><b>${esc(c.name)}</b><span>${c.length} × ${c.width} × ${c.thickness} mm · Qty ${c.quantity}</span><small>${state.cut.includes(c.id)?"Prepared":state.measured.includes(c.id)?"Ready to prepare":"Measurement required"}</small></button>`).join("")}</div><p class="hint">${state.cut.length} of 4 component groups prepared.</p>`;
     } else if (state.level === 4) {
-      panel.innerHTML = `<p class="hint">Select the next component group in the assembly sequence. Correct placements are recorded; incorrect choices can be retried.</p><div class="sequence"><strong>Assembly sequence</strong>${api.ASSEMBLY_ORDER.map((id,i)=>`<div class="sequence-row ${state.assembled.includes(id)?"done":""}"><span>${i+1}</span><b>${esc(componentLabel(id))}</b><small>${state.assembled.includes(id)?"Placed":i===state.assembled.length?"Next":"Waiting"}</small></div>`).join("")}</div><div class="component-grid">${api.COMPONENTS.map(c=>`<button class="component-choice" data-assembly="${c.id}" type="button" ${state.assembled.includes(c.id)?"disabled":""}><b>${esc(c.name)}</b><span>Component group · Qty ${c.quantity}</span><small>${state.assembled.includes(c.id)?"Placed":"Select to place"}</small></button>`).join("")}</div>`;
+      const nextId = api.ASSEMBLY_ORDER[state.assembled.length];
+      const nextComponent = api.COMPONENTS.find((item) => item.id === nextId);
+      const currentStep = state.assembled.length + 1;
+      panel.innerHTML = nextComponent ? `
+        <section class="assembly-focus" aria-live="polite">
+          <p class="assembly-step">ASSEMBLY STEP ${currentStep} OF ${api.ASSEMBLY_ORDER.length}</p>
+          <h3>${currentStep === 1 ? "Start with the chair legs" : "Next, add the " + esc(nextComponent.name.toLowerCase())}</h3>
+          <p>${currentStep === 1
+            ? "Add the four legs together as one component group. You do not need to select four separate pieces."
+            : "Choose this component group to add it to the chair."}</p>
+          <div class="assembly-count">${state.assembled.length} of ${api.ASSEMBLY_ORDER.length} component groups added</div>
+          <button class="assembly-action" data-assembly="${nextId}" type="button">Add ${nextComponent.quantity} ${esc(nextComponent.name.toLowerCase())}</button>
+        </section>
+        <details class="assembly-details">
+          <summary>View the full assembly order</summary>
+          <div class="sequence">${api.ASSEMBLY_ORDER.map((id,i)=>`<div class="sequence-row ${state.assembled.includes(id)?"done":""}"><span>${i+1}</span><b>${esc(componentLabel(id))}</b><small>${state.assembled.includes(id)?"Added":i===state.assembled.length?"Current step":"Up next"}</small></div>`).join("")}</div>
+        </details>` : `<p class="hint">All four component groups have been added.</p>`;
     } else {
       panel.innerHTML = `<div class="safety-note"><strong>Surface preparation</strong><p>In the full game, this stage would use a guided visual coverage activity. For this level prototype, confirm that the simulated sanding stage is complete before choosing a sample finish.</p></div><label class="single-check"><input id="sanding-done" type="checkbox"> Simulated sanding coverage is complete</label><div class="field-row"><label>Sample finish<select id="finish-type"><option value="">Choose a finish</option><option>Water-based clear coat</option><option>Natural oil finish</option></select></label></div><h3>Final inspection checklist</h3><div class="check-list compact">${[["components","All required component groups are present"],["assembly","Assembly sequence is complete"],["surface","Surface preparation is complete"],["finish","Selected finish is recorded"]].map(([id,label])=>`<label><input type="checkbox" name="inspection" value="${id}"><span><b>${label}</b></span></label>`).join("")}</div>`;
     }
