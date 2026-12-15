@@ -67,7 +67,9 @@ The test suite includes the earlier Task 3 measurement tests and `Tests/levels.t
 
 ## 6. Execution Status
 
-- Automated tests: run by the repository GitHub Actions workflow after the Task 4 commit. Do not mark as passed until the workflow reports success.
+- **Automated tests: PASS.** The GitHub Actions run [49514444362](https://github.com/shoyox-hub/WoodCraft-Workshop/actions/runs/49514444362) completed successfully on 15 December 2026. It ran `npm test`, which includes both the Task 3 measurement suite and the new Task 4 level progression suite. See [Task 4 test results](Task4_Levels_Test_Results.md).
+- **GitHub Pages deployment: PASS.** The deployment run [49514444399](https://github.com/shoyox-hub/WoodCraft-Workshop/actions/runs/49514444399) completed successfully on 15 December 2026.
+- Manual browser tests: still need a hands-on check on the published page and should be recorded with the actual browser/device used.
 - Manual browser tests: execute on the published GitHub Pages link and record the actual browser/device used.
 - Unreal 3D performance profiling: pending; this Task 4 deliverable is a browser prototype, not a packaged Unreal build.
 - Security/data-integrity checks: source-level checks are defined above; runtime checks should be repeated if persistence, server services, or external data are added.
