@@ -1,9 +1,9 @@
-name: Publish Measure and Mark demo
+name: Publish WoodCraft Workshop prototypes
 on:
   push:
     branches: [main]
     paths:
-      - 'WoodCraft_Workshop/Prototype/MeasureAndMark/**'
+      - 'WoodCraft_Workshop/Prototype/**'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
 permissions:
@@ -26,7 +26,7 @@ jobs:
           enablement: true
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: WoodCraft_Workshop/Prototype/MeasureAndMark
+          path: WoodCraft_Workshop/Prototype
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
