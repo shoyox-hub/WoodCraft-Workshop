@@ -103,7 +103,7 @@ Because these participants had already seen or used the prototype, this follow-u
 
 ### Next action
 
-Recruit two fresh participants who have not seen or used the prototype and did not help build it. Ask each to try Level 5 without coaching. Record their first action, any hesitation or incorrect action, whether they complete it unaided, and their exact comments.
+The two fresh Level 5 testers have now completed the retest; see the targeted retest section below. Complete their participant background details and individual observations if those details were collected.
 
 
 ## Session observation log
@@ -132,16 +132,16 @@ For each participant, record separately:
 ## Summary
 
 - Number of sessions: Not yet confirmed; the same returning testers completed a follow-up playtest of all six redesigned levels.
-- Category A first-time participants: Two new, previously unexposed testers completed the Level 5 retest.
+- Level 5 retest participants: Two new testers who confirmed they had not previously seen or used the prototype. Whether either helped build the prototype has not yet been confirmed, so the formal A exposure classification remains provisional.
 - Category B participants: Not yet established.
 - Category C participants: Returning testers provided the follow-up feedback; exact count not confirmed.
 - Category D participants: Not yet established.
 - First-round usability issues: Too much text, technical wording, small fonts, unclear focus, confusion about chair-leg selection, and missed finish selection.
 - Follow-up result: Returning testers said the redesigned six-level experience was much easier to understand, icons and visual hints helped, and they no longer felt lost or confused about what to do.
 - Changes made after playtesting: All six levels were redesigned with clearer prompts, more visual guidance, and more prominent actions. Automated tests passed and the updated prototype was deployed.
-- Remaining documentation: Add individual observations for the two fresh Level 5 testers if available, including first action, hesitation, errors, help requested, and whether each completed the task unaided. The two-fresh-tester requirement has been met.
+- Remaining documentation: Add the two Level 5 testers' backgrounds, furniture-making experience, game/computer experience, dates, and individual observations if available. Their prior exposure is recorded as not seen and not used; confirm that neither helped build the prototype before assigning formal Category A.
 
-**Important:** The follow-up feedback came from the same returning testers, not fresh participants. The exact number of testers and individual participant profiles, dates, and task-by-task observations still need to be confirmed. Do not invent details or attribute group feedback to a specific participant without evidence. Automated tests and developer walkthroughs are not participant playtest results.
+**Important:** The six-level follow-up feedback came from the same returning testers, not the two new Level 5 testers. The two new testers reported that they had not seen or used the prototype; whether they helped build it has not yet been confirmed. Their backgrounds and individual task observations were not supplied. Do not invent details or attribute group feedback to a specific participant without evidence. Automated tests and developer walkthroughs are not participant playtest results.
 
 
 ## Targeted retest – redesigned Level 5
