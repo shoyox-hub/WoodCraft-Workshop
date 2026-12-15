@@ -1,15 +1,17 @@
-name: Measure and Mark tests
+name: WoodCraft automated tests
 on:
   push:
     paths:
       - 'WoodCraft_Workshop/Prototype/MeasureAndMark/**'
-      - 'WoodCraft_Workshop/Tests/measurement.test.js'
+      - 'WoodCraft_Workshop/Prototype/Levels/**'
+      - 'WoodCraft_Workshop/Tests/**'
       - 'package.json'
       - '.github/workflows/measure-and-mark.yml'
   pull_request:
     paths:
       - 'WoodCraft_Workshop/Prototype/MeasureAndMark/**'
-      - 'WoodCraft_Workshop/Tests/measurement.test.js'
+      - 'WoodCraft_Workshop/Prototype/Levels/**'
+      - 'WoodCraft_Workshop/Tests/**'
       - 'package.json'
       - '.github/workflows/measure-and-mark.yml'
   workflow_dispatch:
