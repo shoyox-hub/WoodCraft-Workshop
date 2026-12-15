@@ -47,6 +47,38 @@
   function renderContent() {
     const panel = $("level-content");
     if (state.level === 0) {
+      panel.innerHTML = `
+        <div class="order-summary visual-order"><div><span class="visual-icon">📋</span><small>ORDER</small><strong>WC-001</strong></div><div><span class="visual-icon">🪑</span><small>MAKE</small><strong>1 chair</strong></div><div><span class="visual-icon">🌲</span><small>WOOD</small><strong>Pine</strong></div></div>
+        <h3>Find these two Pine supplies</h3>
+        <div class="stock-cards">
+          <article class="stock-card"><span class="stock-icon">▤</span><div><b>Pine board</b><small>ST-P01 · 4 available</small></div><strong>BOARD</strong></article>
+          <article class="stock-card"><span class="stock-icon">▧</span><div><b>Pine panel</b><small>ST-P02 · 1 available</small></div><strong>PANEL</strong></article>
+        </div>
+        <div class="field-row stock-selects"><label>① Select the board<select id="board-stock"><option value="">Choose Pine board</option><option value="ST-P01">ST-P01 · Pine board</option></select></label><label>② Select the panel<select id="panel-stock"><option value="">Choose Pine panel</option><option value="ST-P02">ST-P02 · Pine panel</option></select></label></div>
+        <p class="hint">Choose one of each to continue.</p>`;
+    } else if (state.level === 1) {
+      panel.innerHTML = `<div class="task-prompt"><span class="task-symbol">🦺</span><div><b>Tap all 4 safety checks</b><small>Every item must be checked before continuing.</small></div></div><div class="check-list safety-tiles">${api.SAFETY_ITEMS.map((item,index) => `<label class="safety-tile"><input type="checkbox" name="safety" value="${esc(item)}"><span class="safety-symbol">${["🥽","😷","🎧","🧹"][index]}</span><span><b>${esc(item[0].toUpperCase()+item.slice(1))}</b><small>Tap to confirm</small></span></label>`).join("")}</div><p class="hint">Simulation only. Follow your workshop supervisor's real safety rules.</p>`;
+    } else if (state.level === 2) {
+      panel.innerHTML = `<div class="task-prompt"><span class="task-symbol">📏</span><div><b>Copy the measurements</b><small>Choose a part, then enter its three numbers in millimetres.</small></div></div>
+        <div class="cutlist visual-cutlist"><h3>Chair parts guide</h3>${api.COMPONENTS.map(c=>`<div class="dimension-card"><span class="part-icon">${({legs:"▥",seat:"▰",back:"Ⅱ",cross:"╳"})[c.id]}</span><div><b>${esc(c.name)}</b><small>${c.quantity} needed</small></div><strong>${c.length} <small>×</small> ${c.width} <small>×</small> ${c.thickness} <small>mm</small></strong></div>`).join("")}</div>
+        <div class="field-row measurement-fields"><label>Part<select id="measure-component">${api.COMPONENTS.map(c=>`<option value="${c.id}">${esc(c.name)} · Qty ${c.quantity}</option>`).join("")}</select></label><label>Length<input id="measure-length" inputmode="decimal" placeholder="450 mm"></label><label>Width<input id="measure-width" inputmode="decimal" placeholder="45 mm"></label><label>Thickness<input id="measure-thickness" inputmode="decimal" placeholder="45 mm"></label></div>
+        <button class="small-button" id="check-measurement" type="button">✓ Check this part</button><p class="hint" id="measured-status">${state.measured.length} of 4 parts checked.</p>`;
+    } else if (state.level === 3) {
+      panel.innerHTML = `<div class="task-prompt"><span class="task-symbol">🪚</span><div><b>Prepare each chair part</b><small>Choose a part marked Ready. Complete all four.</small></div></div><div class="component-grid visual-components">${api.COMPONENTS.map(c=>`<button class="component-choice ${state.cut.includes(c.id)?"selected":""}" data-cut="${c.id}" type="button" ${state.cut.includes(c.id)?"disabled":""}><span class="part-icon">${({legs:"▥",seat:"▰",back:"Ⅱ",cross:"╳"})[c.id]}</span><b>${esc(c.name)}</b><span>${c.length} × ${c.width} × ${c.thickness} mm · Qty ${c.quantity}</span><small>${state.cut.includes(c.id)?"✓ Prepared":state.measured.includes(c.id)?"● Ready - tap to prepare":"🔒 Measure first"}</small></button>`).join("")}</div><p class="hint">${state.cut.length} of 4 parts prepared.</p>`;
+    } else if (state.level === 4) {
+      const nextId = api.ASSEMBLY_ORDER[state.assembled.length];
+      const nextComponent = api.COMPONENTS.find((item) => item.id === nextId);
+      const currentStep = state.assembled.length + 1;
+      panel.innerHTML = nextComponent ? `
+        <section class="assembly-focus" aria-live="polite">
+          <p class="assembly-step">ASSEMBLY STEP ${currentStep} OF ${api.ASSEMBLY_ORDER.length}</p>
+          <h3>${currentStep === 1 ? "Start with the chair legs" : "Next, add the " + esc(nextComponent.name.toLowerCase())}</h3>
+          <p>${currentStep === 1 ? "Add all four legs together." : "Add this group to the chair."}</p>
+          <div class="assembly-count">${state.assembled.length} of ${api.ASSEMBLY_ORDER.length} component groups added</div>
+          <button class="assembly-action" data-assembly="${nextId}" type="button">Add ${nextComponent.quantity} ${esc(nextComponent.name.toLowerCase())}</button>
+        </section>
+        <details class="assembly-details"><summary>View the full assembly order</summary><div class="sequence">${api.ASSEMBLY_ORDER.map((id,i)=>`<div class="sequence-row ${state.assembled.includes(id)?"done":""}"><span>${i+1}</span><b>${esc(componentLabel(id))}</b><small>${state.assembled.includes(id)?"Added":i===state.assembled.length?"Current step":"Up next"}</small></div>`).join("")}</div></details>` : `<p class="hint">All four component groups have been added.</p>`;
+    } else {
       panel.innerHTML = `<div class="task-prompt"><span class="task-symbol">✨</span><div><b>Finish your chair</b><small>Complete each step, then check the finished chair.</small></div></div>
         <section class="finish-step"><h3>1. Smooth the surface</h3><label class="single-check"><input id="sanding-done" type="checkbox"> <b>✓ Sanding is complete</b></label></section>
         <section class="finish-step"><h3>2. Choose a finish</h3><div class="finish-options"><label class="finish-option"><input type="radio" name="finish-choice" value="Water-based clear coat"><span class="finish-swatch clear-swatch">✧</span><b>Clear coat</b><small>Water-based</small></label><label class="finish-option"><input type="radio" name="finish-choice" value="Natural oil finish"><span class="finish-swatch oil-swatch">◉</span><b>Natural oil</b><small>Warm wood tone</small></label></div><select id="finish-type" class="visually-hidden" aria-label="Selected sample finish"><option value="">Choose a finish</option><option>Water-based clear coat</option><option>Natural oil finish</option></select></section>
