@@ -27,7 +27,7 @@ Complete one record for every participant before the session. Do not invent name
 | Date and session mode | |
 | Device, browser and screen size | |
 
-**Interpretation rule:** Prior exposure must be considered when interpreting speed, confidence, hesitation, and mistakes. Do not combine first-time and previously exposed participants without labelling the difference. A classmate who has watched a demonstration is not an unexposed tester.
+**Prior-exposure handling rule:** Before testing, classify each participant as (A) first-time/unexposed, (B) has seen a demonstration or screenshots but has not used the prototype, (C) has used/played the prototype before, or (D) helped design/build it. Record the participant's own answers and do not guess. Analyse A participants as the primary evidence for first-time usability. Report B, C, and D participants separately; give their level-completion speed, confidence, and lack of hesitation less weight when judging whether a new learner can understand the level. Their observations can still reveal navigation issues, unclear wording, or defects. If an exposed participant breezes through Level 1, do not treat that as evidence that a first-time furniture learner will do the same. Never pool exposed and unexposed results into one success rate without showing the groups separately.
 
 ## 3. Session rules
 
@@ -152,7 +152,10 @@ For every issue, record:
 
 Report first-time participants separately from participants who had seen or used the prototype. A small convenience sample is exploratory feedback, not proof that all furniture makers or learners will behave the same way.
 
-## 9. Results and current status
+## 9. Results location and current status
+
+Record completed participant profiles, session notes, findings, and proposed changes in [Task5_Playtest_Results.md](Task5_Playtest_Results.md). Keep names and contact details out of the public repository; use participant codes only. The results file is a blank template until genuine sessions have taken place.
+
 
 **No playtest sessions have been conducted or results collected at the time this plan was written.** Tester identities, backgrounds, prior exposure, session dates, observed actions, and outcomes must be filled in after real sessions. Do not mark any participant task as passed based on a developer walkthrough or automated test.
 
