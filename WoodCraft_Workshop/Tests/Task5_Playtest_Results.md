@@ -44,6 +44,27 @@ Friends provided initial playtest feedback. The exact participant count, individ
 
 These are proposed improvements, not changes already implemented. Retest the affected activities after the prototype is updated.
 
+
+## Developer first-time walkthrough – Level 5
+
+**Reviewer:** Developer (self-review; not counted as a participant session)  
+**Exposure:** The reviewer knows the project, so this is a heuristic walkthrough rather than independent first-time-player evidence.  
+**Level reviewed:** Level 5 – Assembly
+
+### Observations
+
+- The assembly activity itself was understandable and did not cause significant difficulty during this walkthrough.
+- The screen contained too much text, making it feel more like a webpage than a game.
+- Scrolling felt unnatural for a game activity; the reviewer preferred having the required information and action visible on one screen.
+- The visual typography did not feel sufficiently game-like.
+- The reviewer suggested short, animated, pre-level tutorials: briefly demonstrate the action, explain the objective, then let the player press Start/OK to begin.
+
+### Interpretation and next action
+
+The main issue noticed in this walkthrough was presentation and information density, not the assembly mechanic. Keep the current focused assembly action, but simplify the Level 5 screen so the objective and next action are immediately visible without unnecessary reading or scrolling. Treat animated tutorials and a broader visual redesign as later improvements; do not expand the scope of this targeted retest.
+
+This self-review does **not** replace the required two fresh, unexposed testers. Their Level 5 sessions must be recorded separately, without coaching or explaining the controls.
+
 ## Session observation log
 
 Add one row per task and participant. Record what happened, not what you assume the participant felt.
@@ -76,7 +97,7 @@ For each participant, record separately:
 - Number of category D participants: Not yet established.
 - Most important usability issue: Players struggled to understand what to do, especially chair-leg selection and finish selection.
 - Most unexpected reported behaviour: Testers did not notice the finish-selection option and did not understand the four-chair-leg selection task.
-- Changes made after playtesting: None recorded yet; proposed changes are listed above.
+- Changes made after playtesting: The Assembly screen was previously simplified to focus on one next component-group action. The developer's first-time walkthrough identified remaining presentation issues: text density, scrolling, and a webpage-like feel. A further Level 5 simplification is the next targeted change.
 - Items still requiring retest: Chair-leg selection, finish selection, instructions, readability, and overall screen focus.
 
 **Important:** Initial feedback has been received, but the number of sessions and individual participant profiles, exposure categories, and task-by-task observations still need to be confirmed from your notes or recollection. Do not invent details or attribute group feedback to a specific participant without evidence. Automated tests and developer walkthroughs are not participant playtest results.
