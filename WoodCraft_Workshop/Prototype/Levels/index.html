@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Six guided woodworking learning levels for the fictional WC-001 wooden chair order.">
+<title>Workshop Levels | WoodCraft Workshop</title>
+<link rel="stylesheet" href="style.css">
+<script src="../MeasureAndMark/measurement.js" defer></script>
+<script src="levels.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<main class="shell">
+<header class="top"><a href="../index.html" class="brand">✦ <span>WOODCRAFT<small>WORKSHOP</small></span></a><span class="order">SAMPLE ORDER · WC-001</span></header>
+<section class="intro"><p class="eyebrow">TASK 4 · LEVELS</p><h1>Build a wooden chair,<br><em>one stage at a time.</em></h1><p>Follow a simplified furniture-maker workflow. Complete each level to unlock the next. Your progress stays in this browser tab and is not sent to a server.</p></section>
+<section class="progress" aria-label="Level progress"><div class="progress-line"><span id="progress-fill"></span></div><div class="progress-meta"><strong id="progress-count">0 / 6 levels complete</strong><span id="progress-stage">Level 1 · Order &amp; stock</span></div></section>
+<nav class="level-nav" aria-label="Learning levels" id="level-nav">
+<button class="level-tab active" data-level="0" type="button"><b>01</b><span>Order &amp; Stock</span></button>
+<button class="level-tab" data-level="1" type="button" disabled><b>02</b><span>Workshop Safety</span></button>
+<button class="level-tab" data-level="2" type="button" disabled><b>03</b><span>Measure &amp; Mark</span></button>
+<button class="level-tab" data-level="3" type="button" disabled><b>04</b><span>Prepare Cuts</span></button>
+<button class="level-tab" data-level="4" type="button" disabled><b>05</b><span>Assembly</span></button>
+<button class="level-tab" data-level="5" type="button" disabled><b>06</b><span>Finish &amp; Inspect</span></button>
+</nav>
+<section class="level-card" id="level-panel" aria-live="polite">
+<div class="level-heading"><span id="level-number">LEVEL 01</span><span id="level-goal">LG-01 · Wood identification</span></div>
+<h2 id="level-title">Review the order and choose stock</h2>
+<p id="level-description">Before production begins, understand the customer's job and confirm that the required Pine stock is available.</p>
+<div id="level-content"></div>
+<div class="feedback" id="feedback" role="status" aria-live="polite">Start by reviewing order WC-001 and selecting the sample stock records.</div>
+<div class="actions"><button class="primary" id="complete-level" type="button">Complete level</button><button class="secondary" id="next-level" type="button" hidden>Continue to next level →</button></div>
+</section>
+<aside class="reference"><h3>WC-001 · Wooden chair</h3><div class="reference-grid"><span>Order quantity<strong>1 chair</strong></span><span>Preferred material<strong>Pine</strong></span><span>Board stock<strong>ST-P01 · 4 boards</strong></span><span>Panel stock<strong>ST-P02 · 1 panel</strong></span></div><p>All sample dimensions, stock quantities and prices are fictional learning data from the project design. They are not official WoodCraft Furniture specifications.</p></aside>
+<footer>WOODCRAFT WORKSHOP <span>LEARN · MEASURE · BUILD</span><a href="https://github.com/shoyox-hub/WoodCraft-Workshop">SOURCE REPOSITORY</a></footer>
+</main>
+</body></html>
