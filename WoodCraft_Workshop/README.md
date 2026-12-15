@@ -35,9 +35,9 @@ The six-level browser prototype turns the earlier workflow and mechanics into a 
 ### Task 5 – Playtest
 The playtest plan defines the intended player feeling for each level, first-time participant tasks, failure-path checks, and a structured observation record. It requires recording each participant's background and whether they had previously seen, used, or helped build the prototype.
 
-[Task 5 Playtest Plan](Tests/Task5_Playtest_Plan.md)
+[Task 5 Playtest Plan](Tests/Task5_Playtest_Plan.md) · [Task 5 Playtest Results](Tests/Task5_Playtest_Results.md)
 
-**Status:** Preparation only. No participant sessions or findings are claimed yet.
+**Status:** Playtest preparation complete; participant sessions and findings are pending. Record genuine session data in [Task5_Playtest_Results.md](Tests/Task5_Playtest_Results.md).
 
 ## Live prototype
 
@@ -63,12 +63,12 @@ No package installation or server is required for the static browser prototypes.
 
 1. Read [Task5_Playtest_Plan.md](Tests/Task5_Playtest_Plan.md) before inviting participants.
 2. Open the live prototype or run it locally using the steps above.
-3. Before the session, record the participant's background, furniture-making experience, game/computer experience, and whether they have seen, used, or helped build the prototype.
+3. Before the session, record the participant's background, furniture-making experience, game/computer experience, and whether they have seen, used, or helped build the prototype. Classify exposure as A (first-time/unexposed), B (seen only), C (previously used), or D (helped develop). Treat A participants as the primary evidence for first-time usability. Report B, C, and D separately and give their speed/confidence less weight; a previously exposed participant breezing through Level 1 does not show that a new learner can do so.
 4. Give the participant the main-path prompts in the playtest plan. Do not demonstrate the levels or coach them through the tasks.
 5. Record observable actions, pauses, mistakes, backtracking, exact feedback messages, help requests, and whether each task was completed unaided. Keep participant comments separate from observed behaviour.
 6. Run at least one failure-path check, such as leaving a required field empty or entering an invalid measurement. Record the exact response and whether the participant can recover.
 7. Compare the observations with the intended player feeling and criteria written for each level. Label previously exposed participants and interpret their results separately.
-8. Add actual session dates, participant codes, device/browser details, observations, and findings to the playtest record. Do not report sessions or results that did not happen.
+8. Add actual session dates, participant codes, device/browser details, observations, and findings to [Task5_Playtest_Results.md](Tests/Task5_Playtest_Results.md). Do not report sessions or results that did not happen.
 
 The written plan covers the human playtest. The `npm test` command separately checks automated Task 3 and Task 4 prototype behaviour; it does not replace participant testing.
 
