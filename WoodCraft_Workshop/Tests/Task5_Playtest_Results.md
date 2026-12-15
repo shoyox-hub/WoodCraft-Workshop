@@ -1,7 +1,7 @@
 # Task 5 – Playtest Results
 
 **Project:** WoodCraft Workshop  
-**Status:** Initial feedback, a follow-up playtest of all six redesigned levels with returning testers, and a Level 5 retest with two new, previously unexposed testers have been reported. Individual session details still need confirmation.  
+**Status:** Initial feedback, a follow-up playtest of all six redesigned levels with returning testers, and a Level 5 retest with two new testers have been reported. Both new testers said they had not previously seen or used the prototype; whether either helped build it remains unconfirmed. Individual session details still need confirmation.  
 **Results file:** Add only observations from sessions that have actually happened.
 
 ## Participant summary
@@ -74,7 +74,7 @@ The redesign uses shorter task prompts, larger visual action areas, icons, and m
 
 The main issue noticed in this walkthrough was presentation and information density, not the assembly mechanic. Keep the current focused assembly action, but simplify the Level 5 screen so the objective and next action are immediately visible without unnecessary reading or scrolling. Treat animated tutorials and a broader visual redesign as later improvements; do not expand the scope of this targeted retest.
 
-This self-review does **not** replace the required two fresh, unexposed testers. Their Level 5 sessions must be recorded separately, without coaching or explaining the controls.
+The two new Level 5 testers have since completed the separate retest documented below. This developer walkthrough remains heuristic evidence only and is not counted as a participant session.
 
 
 ## Follow-up playtest – redesigned six-level prototype
@@ -148,7 +148,7 @@ For each participant, record separately:
 
 **Participants:** Two testers.  
 **Level:** Level 5 – Assembly.  
-**Exposure category:** A – First-time / unexposed. The user confirmed that both testers were new and had not previously tested the prototype.
+**Prior exposure:** Both testers were confirmed as new and reported that they had not previously seen or used the prototype. Whether either helped build the prototype remains unconfirmed, so formal Category A classification is provisional.
 
 ### Reported feedback
 
@@ -164,8 +164,8 @@ This is positive feedback that the simplified Level 5 prompt communicates the in
 
 ### Evidence still to record
 
-- Confirm whether both testers were fresh and unexposed, or had previously seen / used the prototype.
+- Confirm whether either tester helped design or build the prototype before assigning formal Category A status.
 - Record each tester's first action, any hesitation or incorrect action, whether they completed the task without help, and their exact comments.
 - Add session dates and any relevant participant background only if collected.
 
-These two new testers satisfy the supervisor's requirement to have two fresh participants try Level 5. The available feedback is currently group-level; add individual observations if they were recorded.
+These two new testers completed the supervisor's requested Level 5 retest. Their feedback is currently recorded at group level; add individual observations if they were collected.
