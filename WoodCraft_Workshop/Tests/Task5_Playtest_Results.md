@@ -1,7 +1,7 @@
 # Task 5 – Playtest Results
 
 **Project:** WoodCraft Workshop  
-**Status:** Initial feedback, a follow-up playtest of all six redesigned levels with returning testers, and a two-person Level 5 retest have been reported. Exposure status and individual session details for the Level 5 retest still need confirmation.  
+**Status:** Initial feedback, a follow-up playtest of all six redesigned levels with returning testers, and a Level 5 retest with two new, previously unexposed testers have been reported. Individual session details still need confirmation.  
 **Results file:** Add only observations from sessions that have actually happened.
 
 ## Participant summary
@@ -132,14 +132,14 @@ For each participant, record separately:
 ## Summary
 
 - Number of sessions: Not yet confirmed; the same returning testers completed a follow-up playtest of all six redesigned levels.
-- Category A first-time participants: Not yet established; two Level 5 testers have retested the activity, but their prior exposure must be confirmed before classifying them.
+- Category A first-time participants: Two new, previously unexposed testers completed the Level 5 retest.
 - Category B participants: Not yet established.
 - Category C participants: Returning testers provided the follow-up feedback; exact count not confirmed.
 - Category D participants: Not yet established.
 - First-round usability issues: Too much text, technical wording, small fonts, unclear focus, confusion about chair-leg selection, and missed finish selection.
 - Follow-up result: Returning testers said the redesigned six-level experience was much easier to understand, icons and visual hints helped, and they no longer felt lost or confused about what to do.
 - Changes made after playtesting: All six levels were redesigned with clearer prompts, more visual guidance, and more prominent actions. Automated tests passed and the updated prototype was deployed.
-- Remaining requirement: Confirm whether the two Level 5 retest participants were fresh and unexposed. If they were, add their individual observations to establish completion of the fresh-tester requirement; if not, recruit two fresh participants.
+- Remaining documentation: Add individual observations for the two fresh Level 5 testers if available, including first action, hesitation, errors, help requested, and whether each completed the task unaided. The two-fresh-tester requirement has been met.
 
 **Important:** The follow-up feedback came from the same returning testers, not fresh participants. The exact number of testers and individual participant profiles, dates, and task-by-task observations still need to be confirmed. Do not invent details or attribute group feedback to a specific participant without evidence. Automated tests and developer walkthroughs are not participant playtest results.
 
@@ -148,7 +148,7 @@ For each participant, record separately:
 
 **Participants:** Two testers.  
 **Level:** Level 5 – Assembly.  
-**Exposure status:** Not yet confirmed; establish whether these testers had previously seen or used the prototype before classifying them as fresh / unexposed or returning participants.
+**Exposure category:** A – First-time / unexposed. The user confirmed that both testers were new and had not previously tested the prototype.
 
 ### Reported feedback
 
@@ -168,4 +168,4 @@ This is positive feedback that the simplified Level 5 prompt communicates the in
 - Record each tester's first action, any hesitation or incorrect action, whether they completed the task without help, and their exact comments.
 - Add session dates and any relevant participant background only if collected.
 
-Do not classify this retest as satisfying the two-fresh-tester requirement until their exposure status is confirmed.
+These two new testers satisfy the supervisor's requirement to have two fresh participants try Level 5. The available feedback is currently group-level; add individual observations if they were recorded.
