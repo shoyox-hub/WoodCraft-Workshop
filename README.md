@@ -2,15 +2,31 @@
 
 Educational game project for WoodCraft Furniture.
 
-**Current stage:** Task 5 – Playtesting and usability improvements. Initial feedback, the six-level redesign, returning-tester feedback, and a Level 5 retest with two new testers are documented in the results file. Some participant background details remain to be collected.
+**Current stage:** Task 6 – Build and Handover. Tasks 1–5 have been completed and Task 5 Playtesting has been accepted.
 
 ## Start here
 
 **Live prototype:** https://shoyox-hub.github.io/WoodCraft-Workshop/
 
 The prototype hub links to:
-- **Task 4 – Workshop Learning Levels:** six sequential activities for order and stock review, safety, measurement, guided preparation, assembly, and finishing/inspection.
-- **Task 3 – Measure and Mark:** the original standalone measurement activity.
+- **Workshop Learning Levels:** six sequential activities covering order and stock review, workshop safety, measurement, preparing cuts, assembly, and finishing/inspection.
+- **Measure & Mark:** the original standalone measurement activity.
+
+## What the project does
+
+WoodCraft Workshop is a beginner-oriented educational prototype based on a fictional wooden-chair order. It introduces a simplified furniture-making workflow through short interactive activities, visual prompts, and input validation.
+
+The current deliverable is a browser-based prototype built with HTML, CSS, and JavaScript. Unreal Engine 5 is the proposed platform for a future full 3D version; this repository does not contain a packaged Unreal game.
+
+## First five minutes
+
+1. Open the [live prototype hub](https://shoyox-hub.github.io/WoodCraft-Workshop/).
+2. Select **Workshop Learning Levels** to start the six-stage learning experience.
+3. Read the short prompt on Level 1 and select the two required Pine stock items for the sample chair order.
+4. Continue through the safety checklist, measurement, preparation, assembly, and finishing/inspection activities. Complete each stage to unlock the next.
+5. Return to the hub and open **Measure & Mark** to try the standalone measurement mechanic.
+
+For a first-time usability session, let the tester explore without coaching. Record where they pause, make mistakes, request help, or complete an activity unaided.
 
 ## Project documents
 
@@ -19,33 +35,54 @@ The prototype hub links to:
 3. [Task 3 – Mechanics Design](WoodCraft_Workshop/Docs/WoodCraft_Mechanics_Design.md)
 4. [Task 4 – Levels Design](WoodCraft_Workshop/Docs/WoodCraft_Levels_Design.md)
 5. [Task 5 – Playtest Plan](WoodCraft_Workshop/Tests/Task5_Playtest_Plan.md)
+6. [Task 5 – Playtest Results](WoodCraft_Workshop/Tests/Task5_Playtest_Results.md)
 
-## Playtest
+## Run locally
 
-The [Task 5 Playtest Plan](WoodCraft_Workshop/Tests/Task5_Playtest_Plan.md) defines the intended player feeling and observable behaviour for each of the six levels. It includes participant background and prior-exposure records, six main-path tasks, failure-path checks, and an observation template.
-
-**How to run a session:** Open the live prototype above, or follow the local instructions in [WoodCraft_Workshop/README.md](WoodCraft_Workshop/README.md). Record each participant's background and whether they had seen, used, or helped build the prototype before giving the task prompts. Treat first-time/unexposed participants as the primary evidence for first-time usability; report participants who have seen, used, or helped build it separately and give their speed/confidence less weight. Do not coach participants during tasks. Record what they do separately from what they say.
-
-**How to check the results:** Use the participant profile and observation tables in [Task5_Playtest_Results.md](WoodCraft_Workshop/Tests/Task5_Playtest_Results.md). Compare observed actions with each level's intended feeling, note whether participants completed tasks unaided, and document exact validation messages and recovery. Analyse first-time/unexposed participants separately from anyone who has seen, used, or helped build the prototype. Initial group feedback, returning-tester feedback on all six redesigned levels, and the two-new-tester Level 5 retest have been recorded in the results file. Some participant profile details remain outstanding.
-
-## Automated tests
-
-The existing automated tests check the prototype itself. Run all tests from the repository root with Node.js 20 or later:
+1. Clone or download this repository.
+2. Open `WoodCraft_Workshop/Prototype/index.html` in a modern browser to open the hub.
+3. To open the six levels directly, open `WoodCraft_Workshop/Prototype/Levels/index.html`.
+4. To open the standalone mechanic, open `WoodCraft_Workshop/Prototype/MeasureAndMark/index.html`.
+5. To run automated tests, install Node.js 20 or later, open a terminal at the repository root, and run:
 
 ```bash
 npm test
 ```
 
-This runs both the Task 3 measurement tests and Task 4 level progression tests. The written Task 5 plan covers human playtest tasks and failure paths; automated tests do not substitute for participant sessions.
+No package installation or local server is required for these static browser prototypes.
+
+## Playtesting
+
+The [Task 5 Playtest Plan](WoodCraft_Workshop/Tests/Task5_Playtest_Plan.md) describes the participant tasks and intended player feeling for each level. The [Playtest Results](WoodCraft_Workshop/Tests/Task5_Playtest_Results.md) records the original feedback, the six-level clarity redesign, returning-tester feedback, and the fresh Level 5 retest.
+
+For future sessions, record participant background and prior exposure, do not coach during tasks, and keep observed actions separate from what participants say. Interpret first-time participants separately from returning or previously exposed participants.
+
+## Automated tests
+
+Run `npm test` from the repository root with Node.js 20 or later. It runs the Task 3 measurement tests and Task 4 level progression tests. GitHub Actions runs this suite on relevant repository changes.
 
 ## Sample data and scope
 
-The levels reuse fictional sample order WC-001 (one wooden chair), Pine stock ST-P01 and ST-P02, and the Task 2 cut list. Sample dimensions, quantities, and prices are illustrative, not official WoodCraft Furniture specifications. Cutting, assembly, sanding, and finishing are simplified learning interactions, not real machinery instructions.
+The prototype uses fictional sample order WC-001 (one wooden chair), Pine stock ST-P01 and ST-P02, and the component cut list documented in the GDD. Sample dimensions, quantities, and prices are illustrative, not official WoodCraft Furniture specifications or verified supplier prices.
 
-## Technology and limitations
+Cutting, assembly, sanding, finishing, and safety interactions are simplified educational simulations. They are not real machinery instructions, operational safety certification, or a structurally validated chair design.
 
-The current playable deliverables are static HTML, CSS, and JavaScript hosted with GitHub Pages. Unreal Engine 5 remains the proposed platform for the future full 3D game. Unreal runtime profiling and operational safety validation remain pending until that build exists.
+## Technology, performance and security
+
+The current published deliverable is a static HTML, CSS, and JavaScript prototype hosted through GitHub Pages. It has no account system, server-side submission, or persistent save system. Input and progression checks are validated in the browser, and the repository is reviewed to avoid committing credentials or private customer information.
+
+The proposed Unreal Engine 5 full-game target is 60 FPS at 1920 × 1080 (approximately 16.7 ms per frame). Unreal profiling and packaged-build performance checks are not applicable to the current browser prototype and remain future work.
+
+## Handover and limitations
+
+**Included:** learning goals, game design, mechanics design, six playable browser levels, the standalone Measure & Mark activity, playtest plan and results, automated tests, and this run guide.
+
+**Not included:** a packaged Unreal Engine 5 game, real workshop or machinery simulation, account/progress-saving services, official WoodCraft Furniture production data, or verified manufacturing/safety procedures.
+
+**Recommended next steps:** capture and add screenshots of the hub, standalone mechanic, and each of the six levels; complete a final manual browser check of the public link; and consider a future Unreal Engine 5 implementation with profiling on agreed target hardware.
 
 ## Repository
 
-See [WoodCraft_Workshop/README.md](WoodCraft_Workshop/README.md) for the detailed project guide, deliverables, local run instructions, automated test command, and project structure.
+Public source repository: https://github.com/shoyox-hub/WoodCraft-Workshop
+
+See [WoodCraft_Workshop/README.md](WoodCraft_Workshop/README.md) for the detailed project guide and project structure.
