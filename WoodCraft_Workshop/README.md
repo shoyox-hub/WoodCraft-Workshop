@@ -2,7 +2,7 @@
 
 Educational game project for WoodCraft Furniture.
 
-**Current stage:** Task 5 – Playtesting and targeted usability improvements  
+**Current stage:** Task 6 – Build and Handover. Tasks 1–5 are complete, and Task 5 Playtesting has been accepted.  
 **Prototype:** HTML, CSS and JavaScript, published through GitHub Pages  
 **Full-game direction:** Unreal Engine 5 (proposed)
 
@@ -37,13 +37,23 @@ The playtest plan defines the intended player feeling for each level, first-time
 
 [Task 5 Playtest Plan](Tests/Task5_Playtest_Plan.md) · [Task 5 Playtest Results](Tests/Task5_Playtest_Results.md)
 
-**Status:** Initial friend feedback, a follow-up with the returning testers across all six redesigned levels, and a Level 5 retest with two new testers are recorded in [Task5_Playtest_Results.md](Tests/Task5_Playtest_Results.md). Some participant background details and individual observations still need to be completed.
+**Status:** Task 5 Playtesting has been accepted. The results document records the initial feedback, the redesign and follow-up review across all six levels, and the separate Level 5 retest with two different friends. See [Task5_Playtest_Results.md](Tests/Task5_Playtest_Results.md).
 
 ## Live prototype
 
 **Open the prototype hub:** https://shoyox-hub.github.io/WoodCraft-Workshop/
 
 Choose **Workshop Learning Levels** for Task 4 or **Measure & Mark** for the standalone Task 3 activity.
+
+## First five minutes
+
+1. Open the live prototype hub: https://shoyox-hub.github.io/WoodCraft-Workshop/
+2. Select **Workshop Learning Levels**.
+3. Read the short Level 1 prompt and choose the two required Pine stock items for the sample chair order.
+4. Complete the safety checklist, then continue through measurement, preparation, assembly, and finishing/inspection. Each level unlocks after the previous one is completed.
+5. Return to the hub and open **Measure & Mark** to try the standalone measurement activity.
+
+For a first-time playtest, give the participant the task without demonstrating or coaching. Observe where they pause, make mistakes, request help, or complete the activity unaided.
 
 ## How to run locally
 
@@ -152,4 +162,12 @@ WoodCraft-Workshop/
 
 The original project brief does not provide official company stock records, product specifications, target hardware, or operational workshop procedures. The order, stock, dimensions, and prices in this prototype are fictional sample values from the existing project design. The browser prototype demonstrates progression and validation; it is not the finished Unreal Engine 3D game and does not provide real-world machinery training.
 
-**Next step:** Complete the missing participant background details and individual Level 5 observations where available, then submit Task 5 through the internship portal.
+## Task 6 handover
+
+**Included:** the learning goals, game design, mechanics design, six browser-based learning levels, standalone Measure & Mark activity, playtest plan and results, automated tests, and run instructions.
+
+**Left out:** a packaged Unreal Engine 5 game, real machinery simulation or operational safety certification, official WoodCraft Furniture production data, account services, and persistent progress saving.
+
+**Recommended next steps:** add screenshots of the prototype hub, standalone mechanic, and six levels; complete a final manual check of the published link; and consider a future Unreal Engine 5 implementation with performance profiling on agreed hardware.
+
+The current published deliverable is the browser prototype. The Unreal Engine 5 version remains a proposed future direction, not a packaged build.
