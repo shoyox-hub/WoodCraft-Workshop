@@ -81,6 +81,10 @@ The proposed Unreal Engine 5 full-game target is 60 FPS at 1920 × 1080 (approxi
 
 **Recommended next steps:** capture and add screenshots of the hub, standalone mechanic, and each of the six levels; complete a final manual browser check of the public link; and consider a future Unreal Engine 5 implementation with profiling on agreed target hardware.
 
+## Task 6 handover
+
+See [HANDOVER.md](HANDOVER.md) for what is included, what is intentionally out of scope, the remaining verification steps, and a submission-ready note.
+
 ## Repository
 
 Public source repository: https://github.com/shoyox-hub/WoodCraft-Workshop
