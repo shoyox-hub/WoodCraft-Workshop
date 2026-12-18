@@ -39,7 +39,7 @@ The following screenshots show the published project hub, each of the six learni
 
 WoodCraft Workshop is a beginner-oriented educational prototype based on a fictional wooden-chair order. It introduces a simplified furniture-making workflow through short interactive activities, visual prompts, and input validation.
 
-The current deliverable is a browser-based prototype built with HTML, CSS, and JavaScript. Unreal Engine 5 is the proposed platform for a future full 3D version; this repository does not contain a packaged Unreal game.
+The deliverable is a browser-based prototype built with HTML, CSS, and JavaScript.
 
 ## First five minutes
 
@@ -94,13 +94,13 @@ Cutting, assembly, sanding, finishing, and safety interactions are simplified ed
 
 The current published deliverable is a static HTML, CSS, and JavaScript prototype hosted through GitHub Pages. It has no account system, server-side submission, or persistent save system. Input and progression checks are validated in the browser, and the repository is reviewed to avoid committing credentials or private customer information.
 
-The proposed Unreal Engine 5 full-game target is 60 FPS at 1920 × 1080 (approximately 16.7 ms per frame). Unreal profiling and packaged-build performance checks are not applicable to the current browser prototype and remain future work.
+Performance considerations for this browser prototype focus on responsive layout, reliable navigation, and smooth interactions. The project does not claim a formal frame-rate benchmark.
 
 ## Handover and limitations
 
 **Included:** learning goals, game design, mechanics design, six playable browser levels, the standalone Measure & Mark activity, playtest plan and results, automated tests, and this run guide.
 
-**Not included:** a packaged Unreal Engine 5 game, real workshop or machinery simulation, account/progress-saving services, official WoodCraft Furniture production data, or verified manufacturing/safety procedures.
+**Not included:** real workshop or machinery simulation, account/progress-saving services, official WoodCraft Furniture production data, or verified manufacturing/safety procedures.
 
 **Verification:** the project owner has completed a manual browser check of the published hub, navigation, learning levels, and standalone activity. The latest recorded automated test run passed on 15 December 2026; subsequent commits added documentation and screenshots without changing the tested application or test files. The automated suite can be rerun at any time with `npm test`.
 
