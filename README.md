@@ -102,11 +102,11 @@ The proposed Unreal Engine 5 full-game target is 60 FPS at 1920 × 1080 (approxi
 
 **Not included:** a packaged Unreal Engine 5 game, real workshop or machinery simulation, account/progress-saving services, official WoodCraft Furniture production data, or verified manufacturing/safety procedures.
 
-**Recommended next steps:** complete a final manual browser check of the public link and automated test run; then consider a future Unreal Engine 5 implementation with profiling on agreed target hardware.
+**Verification:** the project owner has completed a manual browser check of the published hub, navigation, learning levels, and standalone activity. The latest recorded automated test run passed on 15 December 2026; subsequent commits added documentation and screenshots without changing the tested application or test files. The automated suite can be rerun at any time with `npm test`.
 
 ## Task 6 handover
 
-See [HANDOVER.md](HANDOVER.md) for what is included, what is intentionally out of scope, the remaining verification steps, and a submission-ready note.
+See [HANDOVER.md](HANDOVER.md) for the client-facing delivery summary, scope boundaries, verification record, and submission note.
 
 ## Repository
 
