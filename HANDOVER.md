@@ -19,12 +19,13 @@
 
 The published deliverable is the static browser prototype. Sample order WC-001 and its stock/cut data are fictional and illustrative.
 
-## Next steps
+## Verification and next steps
 
-1. Open the public Pages links in a browser and manually check the hub, navigation, level progression, and standalone activity.
-2. Run `npm test` from the repository root with Node.js 20 or later and confirm the GitHub Actions result is green.
-3. If the project continues beyond this internship task, agree the target hardware and scope before beginning the full Unreal Engine 5 implementation.
+- The project owner has manually opened and tested the published project and confirmed that the hub, navigation, learning levels, and standalone Measure & Mark activity work.
+- The latest recorded GitHub Actions automated test run passed on 15 December 2026. The later commits added screenshots and documentation only; the tested application and test files were not changed afterward.
+- The automated suite can be rerun from the repository root with Node.js 20 or later using `npm test`.
+- If the project continues beyond this internship task, agree the target hardware and scope before beginning a full Unreal Engine 5 implementation.
 
 ## Submission note
 
-I brought the learning goals, design, mechanics, six learning levels, playtesting work, browser prototype, and automated tests together and updated the handover documentation. The hardest part was keeping the learning flow clear across all six levels while preserving the earlier work. The current handover is a browser prototype; a packaged Unreal build and final manual browser verification remain outstanding. The README now includes screenshots of the hub, all six levels, and the standalone Measure & Mark activity.
+I brought the learning goals, design, mechanics, six learning levels, playtesting work, browser prototype, and automated tests together and updated the handover documentation. The hardest part was keeping the learning flow clear across all six levels while preserving the earlier work. The current handover is a browser prototype; a packaged Unreal build remains outside the agreed scope. The owner has manually checked the live browser experience, and the README includes screenshots of the hub, all six levels, and the standalone Measure & Mark activity.
