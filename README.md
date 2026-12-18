@@ -12,6 +12,29 @@ The prototype hub links to:
 - **Workshop Learning Levels:** six sequential activities covering order and stock review, workshop safety, measurement, preparing cuts, assembly, and finishing/inspection.
 - **Measure & Mark:** the original standalone measurement activity.
 
+## Screenshots
+
+The following screenshots show the published project hub, each of the six learning levels, and the standalone measurement activity.
+
+### Project hub
+
+![Project hub](docs/screenshots/01_Project_Hub.png)
+
+### Workshop learning levels
+
+| Level | Screenshot |
+|---|---|
+| 1 – Order and Stock | ![Level 1 – Order and Stock](docs/screenshots/02_Level_1_Order_and_Stock.png) |
+| 2 – Workshop Safety | ![Level 2 – Workshop Safety](docs/screenshots/03_Level_2_Workshop_Safety.png) |
+| 3 – Measure and Mark | ![Level 3 – Measure and Mark](docs/screenshots/04_Level_3_Measure_and_Mark.png) |
+| 4 – Prepare Cuts | ![Level 4 – Prepare Cuts](docs/screenshots/05_Level_4_Prepare_Cuts.png) |
+| 5 – Assembly | ![Level 5 – Assembly](docs/screenshots/06_Level_5_Assembly.png) |
+| 6 – Finish and Inspect | ![Level 6 – Finish and Inspect](docs/screenshots/07_Level_6_Finish_and_Inspect.png) |
+
+### Standalone Measure & Mark prototype
+
+![Standalone Measure and Mark prototype](docs/screenshots/08_Measure_and_Mark_Prototype.png.png)
+
 ## What the project does
 
 WoodCraft Workshop is a beginner-oriented educational prototype based on a fictional wooden-chair order. It introduces a simplified furniture-making workflow through short interactive activities, visual prompts, and input validation.
@@ -79,7 +102,7 @@ The proposed Unreal Engine 5 full-game target is 60 FPS at 1920 × 1080 (approxi
 
 **Not included:** a packaged Unreal Engine 5 game, real workshop or machinery simulation, account/progress-saving services, official WoodCraft Furniture production data, or verified manufacturing/safety procedures.
 
-**Recommended next steps:** capture and add screenshots of the hub, standalone mechanic, and each of the six levels; complete a final manual browser check of the public link; and consider a future Unreal Engine 5 implementation with profiling on agreed target hardware.
+**Recommended next steps:** complete a final manual browser check of the public link and automated test run; then consider a future Unreal Engine 5 implementation with profiling on agreed target hardware.
 
 ## Task 6 handover
 
