@@ -4,7 +4,6 @@ Educational game project for WoodCraft Furniture.
 
 **Current stage:** Task 6 – Build and Handover. Tasks 1–5 are complete, and Task 5 Playtesting has been accepted.  
 **Prototype:** HTML, CSS and JavaScript, published through GitHub Pages  
-**Full-game direction:** Unreal Engine 5 (proposed)
 
 ## Project overview
 
@@ -117,7 +116,7 @@ These values are illustrative learning data, not official WoodCraft Furniture sp
 
 The root `npm test` command runs both the Task 3 measurement tests and Task 4 level progression tests. GitHub Actions runs the suite on relevant pushes and pull requests.
 
-The Task 4 test plan defines manual browser checks, responsive layout checks, performance checks, and security/data-integrity checks. The Task 5 playtest plan defines human participant tasks and a failure path. Browser and participant tests should be marked complete only after they are actually performed. The full Unreal 3D target remains 60 FPS at 1920 × 1080 (approximately 16.7 ms per frame); Unreal profiling is pending because this deliverable is a browser prototype.
+The Task 4 test plan defines manual browser checks, responsive layout checks, performance checks, and security/data-integrity checks. The Task 5 playtest plan defines human participant tasks and a failure path. Browser and participant tests should be marked complete only after they are actually performed.
 
 ## Performance and security notes
 
@@ -160,14 +159,14 @@ WoodCraft-Workshop/
 
 ## Assumptions and limitations
 
-The original project brief does not provide official company stock records, product specifications, target hardware, or operational workshop procedures. The order, stock, dimensions, and prices in this prototype are fictional sample values from the existing project design. The browser prototype demonstrates progression and validation; it is not the finished Unreal Engine 3D game and does not provide real-world machinery training.
+The original project brief does not provide official company stock records, product specifications, target hardware, or operational workshop procedures. The order, stock, dimensions, and prices in this prototype are fictional sample values from the existing project design. The browser prototype demonstrates progression and validation; it does not provide real-world machinery training.
 
 ## Task 6 handover
 
 **Included:** the learning goals, game design, mechanics design, six browser-based learning levels, standalone Measure & Mark activity, playtest plan and results, automated tests, and run instructions.
 
-**Left out:** a packaged Unreal Engine 5 game, real machinery simulation or operational safety certification, official WoodCraft Furniture production data, account services, and persistent progress saving.
+**Left out:** real machinery simulation or operational safety certification, official WoodCraft Furniture production data, account services, and persistent progress saving.
 
-**Recommended next steps:** add screenshots of the prototype hub, standalone mechanic, and six levels; complete a final manual check of the published link; and consider a future Unreal Engine 5 implementation with performance profiling on agreed hardware.
+**Recommended next steps:** maintain the published prototype and make any further changes only if requested by the client.
 
-The current published deliverable is the browser prototype. The Unreal Engine 5 version remains a proposed future direction, not a packaged build.
+The published deliverable is the completed browser-based prototype.
