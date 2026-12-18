@@ -33,7 +33,7 @@ The following screenshots show the published project hub, each of the six learni
 
 ### Standalone Measure & Mark prototype
 
-![Standalone Measure and Mark prototype](docs/screenshots/08_Measure_and_Mark_Prototype.png.png)
+![Standalone Measure and Mark prototype](docs/screenshots/08_Measure_and_Mark_Prototype.png)
 
 ## What the project does
 
